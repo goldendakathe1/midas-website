@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Midas Facility Services | Commercial and Residential Cleaning in the DMV</title>
+<meta name="description" content="Commercial and residential cleaning and facility services across Washington, DC, Maryland, Virginia, and Baltimore.">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#03442f;-webkit-font-smoothing:antialiased}a{color:#04523a;text-decoration:none}a:hover{color:#b8942c}select{appearance:none;-webkit-appearance:none}.bio-more>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-weight:500;font-size:15px;color:var(--c-head,#037a52);border-radius:6px}.bio-more>summary::-webkit-details-marker{display:none}.bio-more>summary:hover{color:#8a6d00}.bio-more>summary:focus-visible{outline:2px solid var(--c-head,#037a52);outline-offset:3px}.bio-more[open] .lbl-more,.bio-more:not([open]) .lbl-less{display:none}.midas-shimmer{background:linear-gradient(100deg,var(--c-head,#037a52) 0%,var(--c-head,#037a52) 40%,#f2d27a 46%,#fff8e1 50%,#d4af37 54%,var(--c-head,#037a52) 60%,var(--c-head,#037a52) 100%);background-size:260% 100%;background-position:150% 0;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:midasGlimmer 4.5s ease-in-out infinite}.midas-spark{position:absolute;pointer-events:none;opacity:0;background:radial-gradient(circle,#fff 0 18%,transparent 20%),linear-gradient(#fff1c2,#fff1c2) center/14% 100% no-repeat,linear-gradient(#fff1c2,#fff1c2) center/100% 14% no-repeat;filter:drop-shadow(0 0 4px #e8c766) drop-shadow(0 0 2px #d4af37);animation:midasSparkle 4.5s ease-in-out infinite}@media (prefers-reduced-motion: reduce){.midas-shimmer{animation:none;background-position:50% 0}.midas-spark{animation:none;opacity:0}}@keyframes midasGlimmer{0%{background-position:150% 0}55%,100%{background-position:-50% 0}}@keyframes midasShine{0%,40%,100%{filter:brightness(1);text-shadow:0 0 0 rgba(255,255,255,0)}50%{filter:brightness(1.35);text-shadow:0 0 18px rgba(255,246,216,.55)}}@keyframes midasSparkle{0%,40%,100%{opacity:0;transform:scale(.2) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}60%{opacity:0;transform:scale(.3) rotate(90deg)}}</style>
+</helmet>
+<div style="{{ theme }}">
+<div style="min-height:100vh;background:linear-gradient(var(--c-ovl,rgba(3,114,76,.38)),var(--c-ovl,rgba(3,114,76,.38))),url(assets/leaf-pattern.png) center/853px auto repeat var(--c-page,#03442f);padding:clamp(12px,4vw,56px) clamp(8px,2vw,24px);box-sizing:border-box;font-family:'Jost',sans-serif;color:var(--c-ink,#04523a)">
+<div style="max-width:1366px;margin:0 auto;background:#f7f6f6;border-radius:28px;overflow:hidden;box-shadow:0 0 0 12px var(--c-frame,rgba(2,62,44,.75)), 0 30px 80px rgba(0,0,0,.45)">
+
+<div style="position:relative;padding-top:16px">
+<div style="height:46px;background:linear-gradient(180deg,var(--c-cta-h,#c8192c) 0%,var(--c-rib2,#a70f20) 55%,var(--c-rib3,#b91427) 100%);box-shadow:0 4px 10px rgba(120,10,20,.25), inset 0 3px 0 -1px rgba(255,255,255,.12), inset 0 -3px 0 -1px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 clamp(20px,4vw,54px);color:#fff4e6">
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:clamp(11px,1.1vw,14px);letter-spacing:.14em;text-transform:uppercase;max-width:42%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ ribbonText }}</span>
+<a href="#offer" onClick="{{ goOffer }}" style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:clamp(11px,1.1vw,14px);letter-spacing:.14em;text-transform:uppercase;color:#fff4e6;white-space:nowrap" style-hover="color:var(--c-acc,#d4af37)">{{ ribbonCta }} →</a>
+</div>
+<sc-if value="{{ isRes }}" hint-placeholder-val="{{ true }}"><img src="assets/bow.png" alt="" aria-hidden="true" style="position:absolute;left:50%;top:-1px;width:112px;height:auto;transform:translateX(-50%);pointer-events:none;z-index:3;filter:drop-shadow(0 6px 8px rgba(90,0,10,.3))"></sc-if>
+</div>
+
+<header style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:18px clamp(20px,4vw,54px)">
+<a href="#top" onClick="{{ goHome }}" aria-label="Midas Facility Services home" style="display:block"><img src="assets/midas-logo.png" alt="Midas Facility Services" style="height:100px;width:auto;display:block;filter:drop-shadow(0 0 .6px var(--c-ink,#04523a)) drop-shadow(0 0 .6px var(--c-ink,#04523a)) drop-shadow(0 2px 3px rgba(10,40,29,.35))"></a>
+<sc-if value="{{ showNav }}" hint-placeholder-val="{{ true }}"><nav style="display:flex;flex-wrap:wrap;gap:6px clamp(18px,2.6vw,36px);font-size:16px;font-weight:500">
+<sc-for list="{{ navItems }}" as="n" hint-placeholder-count="6"><a href="{{ n.href }}" onClick="{{ n.go }}" aria-current="{{ n.current }}" style="{{ n.style }}" style-hover="color:var(--c-head,#037a52)">{{ n.label }}</a></sc-for>
+</nav></sc-if>
+<div style="display:flex;align-items:center;gap:22px;flex-wrap:wrap">
+<sc-if value="{{ showToggle }}" hint-placeholder-val="{{ true }}"><div role="group" aria-label="Choose service type" style="display:inline-flex;gap:4px;padding:4px;border-radius:24px;background:#eceeec">
+<sc-for list="{{ modeTabs }}" as="t" hint-placeholder-count="2">
+<button onClick="{{ t.select }}" aria-pressed="{{ t.pressed }}" style="{{ t.style }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--c-ink,#04523a)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="{{ t.icon }}"></path></svg>{{ t.label }}</button>
+</sc-for>
+</div></sc-if>
+<a href="tel:+15717712261" style="display:flex;flex-direction:column;line-height:1.25;font-size:13px;color:#5c6b64" style-hover="color:var(--c-ink,#04523a)">Call or text<span style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:18px;color:var(--c-head,#037a52)">571-771-2261</span></a>
+<a href="#book" onClick="{{ goBook }}" style="height:48px;padding:0 30px;white-space:nowrap;flex-shrink:0;border-radius:8px;border:2px solid rgba(255,255,255,.92);outline:1px solid var(--c-btn,#035c41);outline-offset:0;background:var(--c-btn,#035c41);color:#fff;font-weight:500;font-size:17px;display:flex;align-items:center;background-image:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0) 55%,rgba(0,0,0,.10));box-shadow:inset 0 1px 0 rgba(255,255,255,.35), inset 0 -3px 0 rgba(0,0,0,.22), 0 5px 12px rgba(4,60,40,.28);text-shadow:0 -1px 0 rgba(0,0,0,.35)" style-hover="background:var(--c-btn-h,#037a52);color:#fff">{{ headerCta }}</a>
+</div>
+</header>
+
+<sc-if value="{{ notHome }}" hint-placeholder-val="{{ false }}">
+<div style="padding:4px clamp(20px,4vw,54px) 0"><a href="#top" onClick="{{ goHome }}" style="display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:500;color:var(--c-head,#037a52)" style-hover="color:#8a6d00">← Back to home</a></div>
+</sc-if>
+<sc-if value="{{ isResBook }}" hint-placeholder-val="{{ false }}">
+<section style="position:relative;overflow:hidden;background:transparent;margin:0 clamp(20px,4vw,54px);border-bottom:1px solid #d9dedb;display:flex;flex-wrap:wrap;align-items:flex-end;gap:0 clamp(20px,3vw,40px);padding:clamp(20px,3vw,40px) 0 0">
+<div style="flex:1 1 340px;max-width:540px;min-width:0;padding-bottom:clamp(40px,5vw,72px);color:#04523a">
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;color:#b01424">RESIDENTIAL CLEANING · DC, MD, VA AND BALTIMORE</span>
+<h1 style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:clamp(40px,4.4vw,66px);line-height:1.02;letter-spacing:-.035em;margin:22px 0 0;color:#037a52;text-wrap:balance">Home cleaning, done to a higher <span style="color:#b8942c">standard.</span></h1>
+<p style="font-size:20px;line-height:1.45;margin:22px 0 0;max-width:460px;color:#3f4f47;text-wrap:pretty">Trusted, background-checked cleaners for your home, on your schedule. Book in two minutes and we'll confirm with a price estimate.</p>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:30px">
+<a href="#book" onClick="{{ goBook }}" style="height:54px;padding:0 30px;border-radius:8px;border:2px solid rgba(255,255,255,.92);outline:1px solid #035c41;background:#035c41;color:#fff;font-weight:500;font-size:18px;display:inline-flex;align-items:center;gap:10px;background-image:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,0) 55%,rgba(0,0,0,.08));box-shadow:0 6px 16px rgba(0,30,20,.35)" style-hover="background:#037a52;color:#fff">Book Your Cleaning <span aria-hidden="true">→</span></a>
+<a href="tel:+15717712261" style="display:flex;flex-direction:column;line-height:1.25;font-size:13px;color:#5c6b64" style-hover="color:#04523a">Or call or text<span style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:20px;color:#037a52">571-771-2261</span></a>
+</div>
+</div>
+<div style="flex:1.5 1 440px;min-width:0;max-width:760px;margin:0 auto;position:relative;display:flex;align-items:flex-end;justify-content:center;padding-top:12px">
+<div aria-hidden="true" style="position:absolute;left:14%;right:14%;bottom:0;height:80%;border-radius:999px 999px 0 0;background:radial-gradient(circle at 50% 40%,#e4f1ea 0%,#e4f1ea 55%,rgba(228,241,234,0) 72%)"></div>
+<img src="assets/woman-cutout.png" alt="Midas cleaner wiping down a table" style="position:relative;height:min(clamp(340px,38vw,580px),80vw);width:auto;max-width:100%;object-fit:contain;object-position:bottom;display:block;z-index:2;filter:drop-shadow(0 14px 24px rgba(4,60,40,.18))">
+</div>
+</section>
+<section aria-label="Why choose Midas" style="margin:0 clamp(20px,4vw,54px);padding:clamp(22px,2.8vw,34px) 0;border-bottom:1px solid #d9dedb">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px 28px;align-items:center"><div style="display:flex;align-items:center;gap:14px;min-width:0"><span style="width:56px;height:56px;box-sizing:border-box;border-radius:50%;background:#f3f3f2;border:5px solid #fff;box-shadow:6px 8px 16px rgba(4,82,58,.16), -2px -2px 6px rgba(255,255,255,.9), inset 2px 3px 6px rgba(4,82,58,.12);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#037a52" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span><div style="min-width:0"><div style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:clamp(26px,2.6vw,36px);line-height:1;letter-spacing:-.03em;color:#035c41">20+</div><div style="margin-top:4px;font-size:15px;line-height:1.3;color:#3f4f47">Years of combined experience</div></div></div><div style="display:flex;align-items:center;gap:14px;min-width:0"><span style="width:56px;height:56px;box-sizing:border-box;border-radius:50%;background:#f3f3f2;border:5px solid #fff;box-shadow:6px 8px 16px rgba(4,82,58,.16), -2px -2px 6px rgba(255,255,255,.9), inset 2px 3px 6px rgba(4,82,58,.12);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#037a52" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3zM8.5 12l2.5 2.5 4.5-5"></path></svg></span><div style="min-width:0"><div style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:clamp(26px,2.6vw,36px);line-height:1;letter-spacing:-.03em;color:#035c41">100%</div><div style="margin-top:4px;font-size:15px;line-height:1.3;color:#3f4f47">Background-checked cleaners</div></div></div><div style="display:flex;align-items:center;gap:14px;min-width:0"><span style="width:56px;height:56px;box-sizing:border-box;border-radius:50%;background:#f3f3f2;border:5px solid #fff;box-shadow:6px 8px 16px rgba(4,82,58,.16), -2px -2px 6px rgba(255,255,255,.9), inset 2px 3px 6px rgba(4,82,58,.12);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#037a52" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"></path></svg></span><div style="min-width:0"><div style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:clamp(26px,2.6vw,36px);line-height:1;letter-spacing:-.03em;color:#035c41">3</div><div style="margin-top:4px;font-size:15px;line-height:1.3;color:#3f4f47">Flexible plans</div></div></div><div style="display:flex;align-items:center;gap:14px;min-width:0"><span style="width:56px;height:56px;box-sizing:border-box;border-radius:50%;background:#f3f3f2;border:5px solid #fff;box-shadow:6px 8px 16px rgba(4,82,58,.16), -2px -2px 6px rgba(255,255,255,.9), inset 2px 3px 6px rgba(4,82,58,.12);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#037a52" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></span><div style="min-width:0"><div style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:clamp(26px,2.6vw,36px);line-height:1;letter-spacing:-.03em;color:#035c41">4</div><div style="margin-top:4px;font-size:15px;line-height:1.3;color:#3f4f47">Regions served</div></div></div></div>
+</section>
+<div style="height:clamp(28px,3.5vw,48px)"></div>
+</sc-if>
+<sc-if value="{{ showHero }}" hint-placeholder-val="{{ true }}">
+<div style="{{ bookWrap }}" onClick="{{ bookBackdrop }}">
+<section style="display:flex;flex-wrap:wrap;gap:clamp(28px,3.5vw,48px);align-items:flex-start;padding:8px clamp(20px,4vw,54px) clamp(28px,4vw,48px)">
+
+<sc-if value="{{ showHeroLeft }}" hint-placeholder-val="{{ true }}"><div style="flex:1.6 1 360px;min-width:0;container-type:inline-size">
+<div style="position:relative;z-index:1;padding-top:24px">
+
+<h1 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:min(76px,9.6cqw);line-height:1.02;letter-spacing:-.035em;margin:24px 0 0;color:var(--c-head,#037a52)">{{ h1a }}<br>{{ h1b }}<br>{{ cleanWord }}</h1>
+<p style="font-size:20px;line-height:1.35;margin:20px 0 0;max-width:min(360px,60cqw);text-wrap:pretty">{{ heroSub }}</p>
+</div>
+<div style="position:relative;margin-top:16cqw">
+<img src="assets/hero-glove.png" alt="Green-gloved hand scrubbing with a soapy sponge" style="position:absolute;right:0;bottom:calc(100% - 4px);width:62cqw;height:auto;pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent,#000 12%),linear-gradient(to bottom,transparent,#000 14%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 12%),linear-gradient(to bottom,transparent,#000 14%);mask-composite:intersect">
+<div aria-hidden="true" style="position:relative;font-family:'Montserrat',sans-serif;font-weight:800;font-size:28.5cqw;line-height:.74;letter-spacing:-.02em;color:var(--c-head,#037a52);padding-bottom:.04em;white-space:nowrap">MIDAS</div>
+</div>
+
+</div>
+</sc-if>
+
+<div id="book" role="{{ bookRole }}" aria-modal="{{ bookModal }}" onClick="{{ stopClick }}" style="position:relative;flex:1 1 340px;max-width:480px;margin:0 auto;background:#fff;border-radius:24px;box-shadow:0 18px 50px rgba(10,40,29,.14);padding:clamp(24px,2.6vw,36px);box-sizing:border-box">
+<sc-if value="{{ isResBook }}" hint-placeholder-val="{{ false }}"><button onClick="{{ closeBook }}" aria-label="Close booking form" style="position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:20px;border:1px solid #e3e5e3;background:#fff;color:#04523a;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center" style-hover="background:#f3f3f2">×</button></sc-if>
+<h2 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:28px;letter-spacing:-.02em;margin:0">{{ formTitle }}</h2>
+<p style="font-size:16px;line-height:1.45;margin:10px 0 0;color:#3f4f47;text-wrap:pretty">{{ formIntro }}</p>
+
+<sc-if value="{{ inForm }}" hint-placeholder-val="{{ true }}">
+<div style="margin-top:24px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:13px;font-weight:500;margin-bottom:8px"><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0">{{ stepLabel }}</span><span style="color:#8a6d00">{{ pct }}</span></div>
+<div style="height:8px;border-radius:4px;background:#eceeec;overflow:hidden"><div style="height:100%;width:{{ pct }};background:var(--c-acc,#d4af37);border-radius:4px;transition:width .3s"></div></div>
+</div>
+</sc-if>
+
+<sc-if value="{{ s1 }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:22px;margin-top:26px">
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Service *
+<div style="position:relative">
+<select value="{{ service }}" onChange="{{ setService }}" style="width:100%;height:48px;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 40px 0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:var(--c-ink,#04523a);cursor:pointer">
+<option value="">Select a service</option>
+<sc-for list="{{ serviceGroups }}" as="g"><optgroup label="{{ g.label }}"><sc-for list="{{ g.items }}" as="o"><option value="{{ o }}">{{ o }}</option></sc-for></optgroup></sc-for>
+</select>
+<svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="var(--c-ink,#04523a)" stroke-width="1.6" style="position:absolute;right:16px;top:17px;pointer-events:none"><path d="M2.5 4.5 6 8l3.5-3.5"></path></svg>
+</div>
+</label>
+<sc-if value="{{ notFacility }}" hint-placeholder-val="{{ true }}"><div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">How often? *
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ freqChips }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div></sc-if>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">{{ typeLabel }}
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ typeChips }}" as="c" hint-placeholder-count="3"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<sc-for list="{{ sizeSelects }}" as="f" hint-placeholder-count="2">
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">{{ f.label }}
+<div style="position:relative">
+<select value="{{ f.value }}" onChange="{{ f.onChange }}" style="width:100%;height:48px;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 36px 0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:var(--c-ink,#04523a);cursor:pointer">
+<sc-for list="{{ f.options }}" as="o"><option value="{{ o }}">{{ o }}</option></sc-for>
+</select>
+<svg width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="var(--c-ink,#04523a)" stroke-width="1.6" style="position:absolute;right:14px;top:17px;pointer-events:none"><path d="M2.5 4.5 6 8l3.5-3.5"></path></svg>
+</div>
+</label>
+</sc-for>
+</div>
+<sc-if value="{{ isResForm }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Any pets? *
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ petChips }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<sc-if value="{{ showPetNote }}" hint-placeholder-val="{{ false }}"><input type="text" aria-label="Pet details" placeholder="Size, temperament, or where they’ll be" value="{{ petNote }}" onChange="{{ set_petNote }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:var(--c-ink,#04523a);width:100%;margin-top:-12px"></sc-if>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Current condition <span style="font-weight:400;font-size:14px;color:#5c6b64">Helps us quote</span>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ condChips }}" as="c" hint-placeholder-count="3"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isComForm }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:22px">
+<sc-if value="{{ notFacility }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Restrooms on site
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ restChips }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Current cleaning setup *
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ provChips }}" as="c" hint-placeholder-count="3"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">When do you want to start? *
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ startChips }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ isFacility }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">What do you need? *
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ needChips }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">How urgent is it? *
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ urgChips }}" as="c" hint-placeholder-count="3"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Describe the issue or project *<textarea rows="3" placeholder="{{ issuePh }}" value="{{ issue }}" onChange="{{ set_issue }}" style="box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:12px 16px;font-family:'Jost',sans-serif;font-size:15px;color:var(--c-ink,#04523a);width:100%;resize:vertical"></textarea></label>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#5c6b64">Midas cleaning clients get preferred member pricing on facility services after six months.</p>
+</div>
+</sc-if>
+</div>
+</sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ s2 }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:22px;margin-top:26px">
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">{{ addonLabel }} <span style="font-weight:400;font-size:14px;color:#5c6b64;margin-top:-6px">Optional — pick any</span>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ addonChips }}" as="c" hint-placeholder-count="5"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<sc-if value="{{ isComForm }}" hint-placeholder-val="{{ false }}"><label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">{{ dateLabel }}
+<input type="date" value="{{ date }}" onChange="{{ setDate }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:var(--c-ink,#04523a)">
+</label>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">{{ timeLabel }}
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ timeChips }}" as="c" hint-placeholder-count="3"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div></sc-if>
+
+<sc-if value="{{ isResForm }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">How will we get in? *
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ accessChips }}" as="c" hint-placeholder-count="5"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<sc-if value="{{ showAccessNote }}" hint-placeholder-val="{{ false }}"><input type="text" aria-label="Entry instructions" placeholder="Code, lockbox location, or instructions" value="{{ accessNote }}" onChange="{{ set_accessNote }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:var(--c-ink,#04523a);width:100%;margin-top:-12px"></sc-if>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Parking
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ parkChips }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Focus areas <span style="font-weight:400;font-size:14px;color:#5c6b64">Optional — pick any</span>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ focusChips }}" as="c" hint-placeholder-count="5"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<sc-if value="{{ showFocusNote }}" hint-placeholder-val="{{ false }}"><input type="text" aria-label="Other focus areas" placeholder="Anything else to focus on?" value="{{ focusNote }}" onChange="{{ set_focusNote }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:var(--c-ink,#04523a);width:100%;margin-top:-12px"></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isComForm }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">After-hours access *
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ comAccessChips }}" as="c" hint-placeholder-count="5"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<sc-if value="{{ showComAccessNote }}" hint-placeholder-val="{{ false }}"><input type="text" aria-label="Access instructions" placeholder="Who to contact, codes, or instructions" value="{{ comAccessNote }}" onChange="{{ set_comAccessNote }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:var(--c-ink,#04523a);width:100%;margin-top:-12px"></sc-if>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Special requirements <span style="font-weight:400;font-size:14px;color:#5c6b64">Optional — pick any</span>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ reqChips }}" as="c" hint-placeholder-count="5"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">{{ walkLabel }}
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ walkChips }}" as="c" hint-placeholder-count="3"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+</div>
+</sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:16px;margin-top:26px">
+<sc-for list="{{ contactInputs }}" as="i" hint-placeholder-count="4">
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">{{ i.label }}
+<input type="{{ i.type }}" placeholder="{{ i.placeholder }}" value="{{ i.value }}" onChange="{{ i.onChange }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:var(--c-ink,#04523a)">
+</label>
+</sc-for>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Anything we should know?
+<textarea value="{{ notes }}" onChange="{{ setNotes }}" rows="3" placeholder="{{ notesPh }}" style="box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:12px 16px;font-family:'Jost',sans-serif;font-size:15px;color:var(--c-ink,#04523a);resize:vertical"></textarea>
+</label>
+
+<sc-if value="{{ isResForm }}" hint-placeholder-val="{{ true }}">
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">How did you hear about us?
+<select value="{{ heard }}" onChange="{{ set_heard }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:var(--c-ink,#04523a);width:100%;cursor:pointer"><option value="">Select one</option><option>Google</option><option>Instagram</option><option>Facebook</option><option>Nextdoor</option><option>Friend or family referral</option><option>Other</option></select>
+</label>
+<label style="display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45;color:#3f4f47;cursor:pointer"><input type="checkbox" checked="{{ consent }}" onChange="{{ toggleConsent }}" style="width:18px;height:18px;margin:2px 0 0;accent-color:#035c41;flex:0 0 auto">Text and email me about my booking. Message and data rates may apply; reply STOP to opt out.</label>
+</sc-if>
+
+<sc-if value="{{ isComForm }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:22px">
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Your title<input type="text" placeholder="Facilities Manager" value="{{ comTitle }}" onChange="{{ set_comTitle }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:var(--c-ink,#04523a);width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">How did you hear about us?<select value="{{ comHeard }}" onChange="{{ set_comHeard }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:var(--c-ink,#04523a);width:100%;cursor:pointer"><option value="">Select one</option><option>Google</option><option>LinkedIn</option><option>Referral</option><option>Email or call from Midas</option><option>Other</option></select></label>
+<label style="display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45;color:#3f4f47;cursor:pointer"><input type="checkbox" checked="{{ comConsent }}" onChange="{{ toggleComConsent }}" style="width:18px;height:18px;margin:2px 0 0;accent-color:#1f2a27;flex:0 0 auto">Text and email me about my walkthrough. Message and data rates may apply; reply STOP to opt out.</label>
+</div>
+</sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ s4 }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:14px;margin-top:26px;color:#04523a">
+<div style="border:1px solid #e3e5e3;border-radius:14px;background:#fff;padding:20px 22px">
+<div style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#5c6b64;font-weight:500">{{ qFirstLabel }}</div>
+<div style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:44px;line-height:1.05;color:var(--c-head,#037a52);margin:6px 0 4px">{{ qFirst }}</div>
+<sc-if value="{{ qHasEach }}" hint-placeholder-val="{{ false }}"><div style="font-size:15px;color:#3f4f47">{{ qEachLine }}</div></sc-if>
+<div style="margin-top:14px;border-top:1px solid #e3e5e3">
+<sc-for list="{{ qLines }}" as="l" hint-placeholder-count="3"><div style="display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #eef0ee;font-size:15px"><span style="color:#3f4f47">{{ l.k }}</span><b style="font-weight:600">{{ l.v }}</b></div></sc-for>
+</div>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#3f4f47">Next, pick your exact time on our calendar and save a card to hold your spot. <strong>Nothing is charged today</strong>, and we charge your quoted price after your clean. Earliest booking is tomorrow. Price is confirmed on arrival if your home differs from what you entered.</p>
+</div>
+</sc-if>
+
+<sc-if value="{{ done }}" hint-placeholder-val="{{ false }}">
+<div style="margin-top:28px;padding:28px;border-radius:16px;background:var(--c-deep,#035c41);color:var(--c-on-deep,#f7f6f6);display:flex;flex-direction:column;gap:10px">
+<span style="width:44px;height:44px;border-radius:22px;background:var(--c-acc,#d4af37);color:var(--c-on-acc,#04523a);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700">✓</span>
+<h3 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:22px;margin:6px 0 0">{{ doneTitle }}</h3>
+<p style="margin:0;font-size:16px;line-height:1.45;color:var(--c-on-deep2,#dfe5e1)">{{ summary }}</p>
+</div>
+</sc-if>
+
+<sc-if value="{{ inForm }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:10px;margin-top:28px">
+<sc-if value="{{ missing }}" hint-placeholder-val="{{ false }}"><span style="font-size:14px;color:#a3362b">{{ missing }}</span></sc-if>
+<div style="display:flex;gap:10px">
+<sc-if value="{{ canBack }}" hint-placeholder-val="{{ false }}">
+<button onClick="{{ back }}" style="flex:0 0 auto;height:52px;padding:0 22px;border:1px solid #cfd3d0;border-radius:8px;background:#fff;color:var(--c-ink,#04523a);font-family:'Jost',sans-serif;font-weight:500;font-size:17px;cursor:pointer;background-image:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0) 55%,rgba(0,0,0,.06));box-shadow:inset 0 1px 0 rgba(255,255,255,.7), inset 0 -3px 0 rgba(0,0,0,.14), 0 5px 12px rgba(4,60,40,.22);text-shadow:0 1px 0 rgba(255,255,255,.45);">← Back</button>
+</sc-if>
+<button onClick="{{ next }}" style="flex:1;height:52px;border:0;border-radius:8px;background:var(--c-cta,var(--c-label,#b01424));color:var(--c-cta-t,#fff4e6);font-family:'Jost',sans-serif;font-weight:500;font-size:18px;cursor:pointer;background-image:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0) 55%,rgba(0,0,0,.10));box-shadow:inset 0 1px 0 rgba(255,255,255,.35), inset 0 -3px 0 rgba(0,0,0,.22), 0 5px 12px rgba(4,60,40,.28);text-shadow:0 -1px 0 rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;gap:10px" style-hover="background:var(--c-cta-h,var(--c-cta-h,#c8192c));color:#ffffff">{{ nextLabel }} <span>→</span></button>
+</div>
+</div>
+</sc-if>
+<p style="margin:22px 0 0;padding-top:16px;border-top:1px solid #eceeec;font-size:13px;line-height:1.5;color:#5c6b64"><sc-if value="{{ isResForm }}" hint-placeholder-val="{{ true }}"><strong style="color:#04523a">{{ minLine }}</strong> </sc-if>We only use your details to schedule and confirm your cleaning.</p>
+</div>
+</section>
+</div>
+
+</sc-if>
+<sc-if value="{{ showPerks }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 32px;padding:clamp(20px,2.5vw,32px) clamp(20px,4vw,54px) clamp(32px,4vw,48px)">
+<sc-for list="{{ perks }}" as="p" hint-placeholder-count="4">
+<div style="display:flex;align-items:center;gap:14px;font-size:18px">
+<span style="flex:0 0 auto;width:68px;height:68px;box-sizing:border-box;border-radius:50%;background:#f3f3f2;border:6px solid #fff;box-shadow:6px 8px 16px rgba(4,82,58,.16), -2px -2px 6px rgba(255,255,255,.9), inset 2px 3px 6px rgba(4,82,58,.12);display:flex;align-items:center;justify-content:center">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--c-head,#037a52)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="{{ p.icon }}"></path></svg>
+</span>
+<span>{{ p.label }}</span>
+</div>
+</sc-for>
+</div>
+
+</sc-if>
+<sc-if value="{{ showOffer }}" hint-placeholder-val="{{ true }}">
+<section id="offer" style="padding:0 clamp(20px,4vw,54px) clamp(40px,5vw,64px);border-top:1px solid #e3e5e3">
+<sc-if value="{{ isRes }}" hint-placeholder-val="{{ true }}">
+<div style="position:relative;margin:28px calc(-1 * clamp(20px,4vw,54px)) 76px">
+<div style="height:46px;background:linear-gradient(180deg,var(--c-cta-h,#c8192c) 0%,var(--c-rib2,#a70f20) 55%,var(--c-rib3,#b91427) 100%);box-shadow:0 4px 10px rgba(120,10,20,.25), inset 0 3px 0 -1px rgba(255,255,255,.12), inset 0 -3px 0 -1px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:flex-end;padding:0 clamp(20px,4vw,54px)">
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:clamp(11px,1.1vw,14px);letter-spacing:.14em;text-transform:uppercase;color:#fff4e6;white-space:nowrap">30-Day Holiday &amp; New Year Special</span>
+</div>
+<img src="assets/bow.png" alt="" aria-hidden="true" style="position:absolute;left:clamp(20px,6vw,90px);top:-17px;width:112px;height:auto;pointer-events:none;filter:drop-shadow(0 6px 8px rgba(90,0,10,.3))">
+</div>
+</sc-if>
+<sc-if value="{{ isCom }}" hint-placeholder-val="{{ false }}"><div style="height:clamp(32px,4vw,56px)"></div></sc-if>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 40px">
+<div style="max-width:620px">
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;color:var(--c-label,#b01424)">{{ offerLabel }}</span>
+<h2 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(30px,3.4vw,46px);line-height:1.05;letter-spacing:-.03em;margin:12px 0 0;color:var(--c-head,#037a52);text-wrap:balance">{{ offerTitle }}</h2>
+</div>
+<p style="font-size:18px;line-height:1.45;margin:0;max-width:420px;text-wrap:pretty">{{ offerIntro }}</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:36px;align-items:stretch">
+<sc-for list="{{ cards }}" as="p" hint-placeholder-count="3">
+<div style="{{ p.card }}">
+<sc-if value="{{ p.badge }}" hint-placeholder-val="{{ false }}"><span style="position:absolute;top:-14px;left:28px;height:28px;padding:0 14px;border-radius:14px;background:#8f6f1a;color:#fff;box-shadow:0 0 0 2px #fff;font-family:'Montserrat',sans-serif;font-weight:700;font-size:12px;letter-spacing:.08em;display:flex;align-items:center">{{ p.badge }}</span></sc-if>
+<h3 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:26px;letter-spacing:-.02em;margin:0">{{ p.name }}</h3>
+<span style="font-size:16px;line-height:1.45;margin-top:8px;opacity:.9;text-wrap:pretty">{{ p.cadence }}</span>
+<ul style="list-style:none;margin:22px 0 0;padding:{{ p.pad }};border-top:{{ p.rule }};display:flex;flex-direction:column;gap:12px;font-size:17px;line-height:1.35;flex:1">
+<sc-for list="{{ p.perks }}" as="it"><li style="display:flex;gap:10px"><span style="color:{{ p.tick }};font-weight:700">✓</span><span>{{ it }}</span></li></sc-for>
+</ul>
+<button onClick="{{ p.choose }}" style="{{ p.btn }}">{{ p.cta }} <span>→</span></button>
+</div>
+</sc-for>
+</div>
+<p style="margin:20px 0 0;font-size:14px;color:#5c6b64;text-wrap:pretty">{{ offerFine }}</p>
+</section>
+
+</sc-if>
+<sc-if value="{{ showServices }}" hint-placeholder-val="{{ true }}">
+<section id="services" style="padding:clamp(24px,4vw,48px) clamp(20px,4vw,54px) clamp(40px,5vw,72px);border-top:1px solid #e3e5e3">
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;color:var(--c-label,#b01424)">{{ servicesLabel }}</span>
+<h2 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(30px,3.4vw,46px);line-height:1.05;letter-spacing:-.03em;margin:12px 0 0;max-width:640px;text-wrap:balance">{{ servicesTitle }}</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:clamp(24px,3vw,40px);margin-top:36px">
+<sc-for list="{{ serviceList }}" as="g" hint-placeholder-count="3">
+<div style="border-top:2px solid var(--c-deep,#035c41);padding-top:18px">
+<h3 style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:19px;margin:0 0 14px">{{ g.label }}</h3>
+<ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:17px;line-height:1.3">
+<sc-for list="{{ g.items }}" as="it"><li style="display:flex;gap:10px"><span style="color:var(--c-acc,#d4af37)">✓</span><span>{{ it }}</span></li></sc-for>
+</ul>
+</div>
+</sc-for>
+</div>
+<sc-if value="{{ servicesNote }}" hint-placeholder-val="{{ false }}"><p style="margin:28px 0 0;font-size:15px;color:#5c6b64;text-wrap:pretty">{{ servicesNote }}</p></sc-if>
+</section>
+
+</sc-if>
+<sc-if value="{{ showAbout }}" hint-placeholder-val="{{ true }}">
+<section id="about" style="display:flex;flex-wrap:wrap;gap:24px clamp(32px,5vw,80px);padding:clamp(32px,4vw,56px) clamp(20px,4vw,54px) clamp(40px,5vw,64px);border-top:1px solid #e3e5e3">
+<div style="flex:1 1 320px;max-width:560px">
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;color:var(--c-label,#b01424)">ABOUT MIDAS</span>
+<h2 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(30px,3.4vw,46px);line-height:1.05;letter-spacing:-.03em;margin:12px 0 0;color:var(--c-head,#037a52);text-wrap:balance">{{ aboutTitle }}</h2>
+</div>
+<div style="flex:1 1 340px;display:flex;flex-direction:column;gap:22px;padding-top:6px">
+<p style="font-size:19px;line-height:1.5;margin:0;text-wrap:pretty">{{ aboutText }}</p>
+<div style="display:flex;flex-direction:column;gap:10px">
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;color:#5c6b64">WHERE WE WORK</span>
+<div style="display:flex;flex-wrap:wrap;gap:8px">
+<sc-for list="{{ areas }}" as="a" hint-placeholder-count="5"><span style="display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border-radius:18px;background:#fff;border:1px solid #e3e5e3;font-size:15px;font-weight:500"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--c-head,#037a52)" stroke-width="2"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>{{ a }}</span></sc-for>
+</div>
+</div>
+</div>
+</section>
+
+
+
+</sc-if>
+<sc-if value="{{ showTeam }}" hint-placeholder-val="{{ true }}">
+<div style="{{ teamWrap }}">
+<sc-if value="{{ showTrustPanel }}" hint-placeholder-val="{{ true }}"><section id="team" style="margin:0 clamp(20px,4vw,54px) clamp(20px,4vw,54px);background:var(--c-team-bg,#035c41);border:var(--c-team-bd,0);border-radius:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(28px,5vw,72px);align-items:end;padding:clamp(28px,5vw,64px) clamp(24px,5vw,64px) 0;overflow:hidden">
+<div style="align-self:center;padding-bottom:clamp(0px,4vw,56px);color:var(--c-team-t,var(--c-on-deep,#f7f6f6))">
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;color:var(--c-team-acc,var(--c-acc,#d4af37))">OUR PEOPLE</span>
+<h2 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(34px,3.8vw,52px);line-height:1.05;letter-spacing:-.03em;margin:14px 0 0;text-wrap:balance">{{ peopleA }} <span style="color:var(--c-team-acc,var(--c-acc,#d4af37))">{{ peopleB }}</span></h2>
+<p style="font-size:19px;line-height:1.45;margin:20px 0 0;max-width:440px;color:var(--c-team-t2,var(--c-on-deep2,#dfe5e1));text-wrap:pretty">{{ peopleText }}</p>
+<a href="#book" onClick="{{ goBook }}" style="margin-top:30px;height:48px;padding:0 32px;border-radius:8px;background:var(--c-btn,#035c41);color:#fff;font-weight:500;font-size:17px;display:inline-flex;background-image:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0) 55%,rgba(0,0,0,.10));box-shadow:inset 0 1px 0 rgba(255,255,255,.35), inset 0 -3px 0 rgba(0,0,0,.22), 0 5px 12px rgba(4,60,40,.28);text-shadow:0 -1px 0 rgba(0,0,0,.35);align-items:center;gap:10px;border:2px solid rgba(255,255,255,.92);outline:1px solid var(--c-btn,#035c41);outline-offset:0" style-hover="background:var(--c-btn-h,#037a52);color:#fff">{{ peopleCta }} <span>→</span></a>
+</div>
+<div style="justify-self:center;width:100%;max-width:460px;aspect-ratio:4/5;border-radius:999px 999px 0 0;overflow:hidden;border:6px solid var(--c-acc,#d4af37);border-bottom:0;background:#14130f">
+<sc-if value="{{ isRes }}" hint-placeholder-val="{{ true }}"><img src="assets/midas-team.jpg" alt="Midas cleaner wiping down a wooden table" style="width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block"></sc-if>
+<sc-if value="{{ isCom }}" hint-placeholder-val="{{ false }}"><img src="assets/midas-team-commercial.jpg" alt="Midas cleaner wiping a table in a commercial lounge" style="width:100%;height:100%;object-fit:cover;object-position:48% 40%;display:block"></sc-if>
+</div>
+</section></sc-if>
+<section aria-labelledby="meet-team" style="padding:clamp(12px,2vw,24px) clamp(20px,4vw,54px) clamp(40px,5vw,64px)">
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;color:var(--c-label,#b01424)">OUR LEADERSHIP</span>
+<h2 id="meet-team" style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(30px,3.4vw,46px);line-height:1.05;letter-spacing:-.03em;margin:12px 0 0;color:var(--c-head,#037a52);text-wrap:balance">The people behind the Midas touch</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:36px">
+<div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:32px 28px 30px;border-radius:20px;background:#fff;border:1px solid #e3e5e3;box-shadow:0 10px 30px rgba(4,82,58,.08)">
+<div style="width:200px;height:200px;border-radius:50%;border:9px solid transparent;background:linear-gradient(#e8ece9,#e8ece9) padding-box,conic-gradient(from 210deg,#8c6a10,#e9c252,#fff3c2,#d9a91f,#9b7413,#f2d06b,#fff8dc,#c8961a,#8c6a10) border-box;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;box-shadow:0 0 0 1px rgba(110,80,8,.55),0 14px 30px rgba(4,82,58,.22)"><img src="{{ imgGolden }}" alt="Portrait of Golden Daka" style="width:100%;height:100%;object-fit:cover;transform:scale(1.08);display:block"></div>
+<h3 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.01em;margin:20px 0 0">Golden Daka</h3>
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--c-label,#b01424);margin-top:6px">Founder &amp; General Manager</span>
+<div style="display:flex;gap:10px;margin-top:12px"><button onClick="{{ openContactGolden }}" aria-label="Email for Golden" style="cursor:pointer;padding:0;width:40px;height:40px;border-radius:20px;border:1.5px solid var(--c-head,#037a52);background:#fff;color:var(--c-head,#037a52);display:inline-flex;align-items:center;justify-content:center" style-hover="background:var(--c-head,#037a52);color:#fff"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"></rect><path d="M3.5 6.5 12 13l8.5-6.5"></path></svg></button></div>
+<div style="width:100%;margin-top:auto;padding-top:8px;text-align:center"><button onClick="{{ openGolden }}" style="margin-top:14px;height:40px;padding:0 20px;border-radius:20px;border:1px solid #d9dcda;background:#fff;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:var(--c-head,#037a52);cursor:pointer;display:inline-flex;align-items:center;gap:8px" style-hover="border-color:var(--c-head,#037a52);background:#f3f6f4">Read bio <span aria-hidden="true">→</span></button></div>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:32px 28px 30px;border-radius:20px;background:#fff;border:1px solid #e3e5e3;box-shadow:0 10px 30px rgba(4,82,58,.08)">
+<div style="width:200px;height:200px;border-radius:50%;border:9px solid transparent;background:linear-gradient(#e8ece9,#e8ece9) padding-box,conic-gradient(from 210deg,#8c6a10,#e9c252,#fff3c2,#d9a91f,#9b7413,#f2d06b,#fff8dc,#c8961a,#8c6a10) border-box;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;box-shadow:0 0 0 1px rgba(110,80,8,.55),0 14px 30px rgba(4,82,58,.22)"><img src="{{ imgMariz }}" alt="Portrait of Mariz Carmela Gonzales" style="width:100%;height:100%;object-fit:cover;transform:scale(1.08);display:block"></div>
+<h3 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.01em;margin:20px 0 0">Mariz Carmela Gonzales</h3>
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--c-label,#b01424);margin-top:6px">Head of Business Operations &amp; Strategy</span>
+<div style="display:flex;margin-top:12px"><button onClick="{{ openContactMariz }}" aria-label="Phone and email for Mariz" style="cursor:pointer;padding:0;width:44px;height:44px;border-radius:22px;border:1.5px solid var(--c-head,#037a52);background:#fff;color:var(--c-head,#037a52);display:inline-flex;align-items:center;justify-content:center" style-hover="background:var(--c-head,#037a52);color:#fff"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M15 6H4.5A1.5 1.5 0 0 0 3 7.5v10A1.5 1.5 0 0 0 4.5 19h13a1.5 1.5 0 0 0 1.5-1.5V13"></path><path d="M3.5 8 11 13.5l4-2.9"></path><path fill="currentColor" stroke="none" d="M17.3 2.6a.6.6 0 0 1 .6-.6h1.4a.6.6 0 0 1 .6.5c.05.5.17 1 .35 1.45a.6.6 0 0 1-.14.63l-.62.62a6.3 6.3 0 0 0 2.6 2.6l.62-.62a.6.6 0 0 1 .63-.14c.46.18.95.3 1.45.35a.6.6 0 0 1 .5.6V9.4a.6.6 0 0 1-.6.6 7.4 7.4 0 0 1-7.4-7.4z"></path></svg></button></div>
+<div style="width:100%;margin-top:auto;padding-top:8px;text-align:center"><button onClick="{{ openMariz }}" style="margin-top:14px;height:40px;padding:0 20px;border-radius:20px;border:1px solid #d9dcda;background:#fff;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:var(--c-head,#037a52);cursor:pointer;display:inline-flex;align-items:center;gap:8px" style-hover="border-color:var(--c-head,#037a52);background:#f3f6f4">Read bio <span aria-hidden="true">→</span></button></div>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:32px 28px 30px;border-radius:20px;background:#fff;border:1px solid #e3e5e3;box-shadow:0 10px 30px rgba(4,82,58,.08)">
+<div style="width:200px;height:200px;border-radius:50%;border:9px solid transparent;background:linear-gradient(#e8ece9,#e8ece9) padding-box,conic-gradient(from 210deg,#8c6a10,#e9c252,#fff3c2,#d9a91f,#9b7413,#f2d06b,#fff8dc,#c8961a,#8c6a10) border-box;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;box-shadow:0 0 0 1px rgba(110,80,8,.55),0 14px 30px rgba(4,82,58,.22)"><img src="{{ imgJesna }}" alt="Portrait of Jesna Baldeo" style="width:100%;height:100%;object-fit:cover;transform:scale(1.08);display:block"></div>
+<h3 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.01em;margin:20px 0 0">Jesna Baldeo</h3>
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--c-label,#b01424);margin-top:6px">Head of Sales, GTM &amp; Business Development</span>
+<div style="display:flex;margin-top:12px"><button onClick="{{ openContactJesna }}" aria-label="Phone and email for Jesna" style="cursor:pointer;padding:0;width:44px;height:44px;border-radius:22px;border:1.5px solid var(--c-head,#037a52);background:#fff;color:var(--c-head,#037a52);display:inline-flex;align-items:center;justify-content:center" style-hover="background:var(--c-head,#037a52);color:#fff"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M15 6H4.5A1.5 1.5 0 0 0 3 7.5v10A1.5 1.5 0 0 0 4.5 19h13a1.5 1.5 0 0 0 1.5-1.5V13"></path><path d="M3.5 8 11 13.5l4-2.9"></path><path fill="currentColor" stroke="none" d="M17.3 2.6a.6.6 0 0 1 .6-.6h1.4a.6.6 0 0 1 .6.5c.05.5.17 1 .35 1.45a.6.6 0 0 1-.14.63l-.62.62a6.3 6.3 0 0 0 2.6 2.6l.62-.62a.6.6 0 0 1 .63-.14c.46.18.95.3 1.45.35a.6.6 0 0 1 .5.6V9.4a.6.6 0 0 1-.6.6 7.4 7.4 0 0 1-7.4-7.4z"></path></svg></button></div>
+<div style="width:100%;margin-top:auto;padding-top:8px;text-align:center"><button onClick="{{ openJesna }}" style="margin-top:14px;height:40px;padding:0 20px;border-radius:20px;border:1px solid #d9dcda;background:#fff;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:var(--c-head,#037a52);cursor:pointer;display:inline-flex;align-items:center;gap:8px" style-hover="border-color:var(--c-head,#037a52);background:#f3f6f4">Read bio <span aria-hidden="true">→</span></button></div>
+</div>
+</div>
+</section>
+<section aria-labelledby="by-numbers" style="padding:0 clamp(20px,4vw,54px) clamp(40px,5vw,64px)">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 40px">
+<div style="max-width:620px">
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;color:var(--c-label,#b01424)">BY THE NUMBERS</span>
+<h2 id="by-numbers" style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(30px,3.4vw,46px);line-height:1.05;letter-spacing:-.03em;margin:12px 0 0;color:var(--c-head,#037a52);text-wrap:balance">Experience you can trust, at every level</h2>
+</div>
+<p style="font-size:18px;line-height:1.45;margin:0;max-width:420px;color:#3f4f47;text-wrap:pretty">Our leadership brings decades of strategy, operations, and client experience from leading organizations around the world.</p>
+</div>
+<div style="margin-top:32px;background:#d9dedb;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,max(260px,30%)),1fr));gap:1px">
+<div style="background:#f7f6f6;padding:clamp(24px,2.6vw,36px);display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px">
+<span style="flex:0 0 auto;width:68px;height:68px;box-sizing:border-box;border-radius:50%;background:#f3f3f2;border:6px solid #fff;box-shadow:6px 8px 16px rgba(4,82,58,.16), -2px -2px 6px rgba(255,255,255,.9), inset 2px 3px 6px rgba(4,82,58,.12);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--c-head,#037a52)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span>
+<div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(56px,6vw,84px);line-height:1;letter-spacing:-.04em;color:var(--c-stat,#035c41)">20<span style="color:var(--c-stat2,#3f9e74);font-weight:600">+</span></div>
+<p style="margin:0;font-size:16px;line-height:1.45;color:#3f4f47;max-width:280px;text-wrap:pretty">Years of combined professional experience</p>
+</div><div style="background:#f7f6f6;padding:clamp(24px,2.6vw,36px);display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px">
+<span style="flex:0 0 auto;width:68px;height:68px;box-sizing:border-box;border-radius:50%;background:#f3f3f2;border:6px solid #fff;box-shadow:6px 8px 16px rgba(4,82,58,.16), -2px -2px 6px rgba(255,255,255,.9), inset 2px 3px 6px rgba(4,82,58,.12);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--c-head,#037a52)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5l8-2v18M12 8h8v13M2 21h20M7 8h2M7 12h2M7 16h2M15 12h2M15 16h2"></path></svg></span>
+<div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(56px,6vw,84px);line-height:1;letter-spacing:-.04em;color:var(--c-stat,#035c41)">10<span style="color:var(--c-stat2,#3f9e74);font-weight:600">+</span></div>
+<p style="margin:0;font-size:16px;line-height:1.45;color:#3f4f47;max-width:280px;text-wrap:pretty">Organizations represented in our professional backgrounds</p>
+</div><div style="background:#f7f6f6;padding:clamp(24px,2.6vw,36px);display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px">
+<span style="flex:0 0 auto;width:68px;height:68px;box-sizing:border-box;border-radius:50%;background:#f3f3f2;border:6px solid #fff;box-shadow:6px 8px 16px rgba(4,82,58,.16), -2px -2px 6px rgba(255,255,255,.9), inset 2px 3px 6px rgba(4,82,58,.12);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--c-head,#037a52)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"></path></svg></span>
+<div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(56px,6vw,84px);line-height:1;letter-spacing:-.04em;color:var(--c-stat,#035c41)">7<span style="color:var(--c-stat2,#3f9e74);font-weight:600">+</span></div>
+<p style="margin:0;font-size:16px;line-height:1.45;color:#3f4f47;max-width:280px;text-wrap:pretty">Industries represented in our collective experience</p>
+</div><div style="background:#f7f6f6;padding:clamp(24px,2.6vw,36px);display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px">
+<span style="flex:0 0 auto;width:68px;height:68px;box-sizing:border-box;border-radius:50%;background:#f3f3f2;border:6px solid #fff;box-shadow:6px 8px 16px rgba(4,82,58,.16), -2px -2px 6px rgba(255,255,255,.9), inset 2px 3px 6px rgba(4,82,58,.12);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--c-head,#037a52)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14.2c2 .7 3.5 2.6 3.5 5.8"></path></svg></span>
+<div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(56px,6vw,84px);line-height:1;letter-spacing:-.04em;color:var(--c-stat,#035c41)">2,000<span style="color:var(--c-stat2,#3f9e74);font-weight:600">+</span></div>
+<p style="margin:0;font-size:16px;line-height:1.45;color:#3f4f47;max-width:280px;text-wrap:pretty">Employees at enterprises within our leadership's professional experience</p>
+</div><div style="background:#f7f6f6;padding:clamp(24px,2.6vw,36px);display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px">
+<span style="flex:0 0 auto;width:68px;height:68px;box-sizing:border-box;border-radius:50%;background:#f3f3f2;border:6px solid #fff;box-shadow:6px 8px 16px rgba(4,82,58,.16), -2px -2px 6px rgba(255,255,255,.9), inset 2px 3px 6px rgba(4,82,58,.12);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--c-head,#037a52)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"></path></svg></span>
+<div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(56px,6vw,84px);line-height:1;letter-spacing:-.04em;color:var(--c-stat,#035c41)">3<span style="color:var(--c-stat2,#3f9e74);font-weight:600"></span></div>
+<p style="margin:0;font-size:16px;line-height:1.45;color:#3f4f47;max-width:280px;text-wrap:pretty">International markets served throughout our careers</p>
+</div><div style="background:#f7f6f6;padding:clamp(24px,2.6vw,36px);display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px">
+<span style="flex:0 0 auto;width:68px;height:68px;box-sizing:border-box;border-radius:50%;background:#f3f3f2;border:6px solid #fff;box-shadow:6px 8px 16px rgba(4,82,58,.16), -2px -2px 6px rgba(255,255,255,.9), inset 2px 3px 6px rgba(4,82,58,.12);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--c-head,#037a52)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"></path><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6"></path></svg></span>
+<div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(56px,6vw,84px);line-height:1;letter-spacing:-.04em;color:var(--c-stat,#035c41)">4<span style="color:var(--c-stat2,#3f9e74);font-weight:600"></span></div>
+<p style="margin:0;font-size:16px;line-height:1.45;color:#3f4f47;max-width:280px;text-wrap:pretty">Universities represented across our leadership team</p>
+</div>
+</div>
+</section>
+</div>
+</sc-if>
+<sc-if value="{{ showCareers }}" hint-placeholder-val="{{ false }}">
+<section aria-labelledby="careers-title" style="padding:clamp(24px,4vw,48px) clamp(20px,4vw,54px) clamp(40px,5vw,64px);max-width:760px">
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;color:var(--c-label,#b01424)">CAREERS</span>
+<h2 id="careers-title" style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(30px,3.4vw,46px);line-height:1.05;letter-spacing:-.03em;margin:12px 0 0;color:var(--c-head,#037a52)">Join the Midas team</h2>
+<p style="font-size:18px;line-height:1.5;margin:14px 0 0;color:#3f4f47">Fill out the form below and we'll be in touch.</p>
+<sc-if value="{{ jobOpen }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:22px;margin-top:32px">
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Position *<select value="{{ jRole }}" onChange="{{ set_jRole }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%;cursor:pointer"><option value="Cleaner">Cleaner</option></select></label>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px">
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Full name *<input type="text" autocomplete="name" placeholder="Jane Smith" value="{{ jName }}" onChange="{{ set_jName }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Phone *<input type="tel" autocomplete="tel" placeholder="(202) 555-0123" value="{{ jPhone }}" onChange="{{ set_jPhone }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Email *<input type="email" autocomplete="email" placeholder="you@email.com" value="{{ jEmail }}" onChange="{{ set_jEmail }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">ZIP code *<input type="text" autocomplete="postal-code" placeholder="20001" value="{{ jZip }}" onChange="{{ set_jZip }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+</div>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Resume<span style="font-weight:400;font-size:14px;color:#5c6b64;margin-top:-4px">PDF or Word, optional</span><input type="file" accept=".pdf,.doc,.docx" onChange="{{ setResume }}" style="font-family:'Jost',sans-serif;font-size:15px;color:#04523a"></label>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Primary mode of transportation *
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ transChips }}" as="c" hint-placeholder-count="5"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">How far are you willing to travel for jobs? *
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ distChips }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Part-time or full-time? *
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ typeChipsJ }}" as="c" hint-placeholder-count="3"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Preferred working times *<span style="font-weight:400;font-size:14px;color:#5c6b64;margin-top:-4px">Tap every block you're available</span>
+<div style="overflow-x:auto"><div role="group" aria-label="Weekly availability" style="display:grid;grid-template-columns:56px repeat(4,minmax(84px,1fr));gap:6px;min-width:420px;font-size:13px">
+<span></span><sc-for list="{{ availHead }}" as="h" hint-placeholder-count="4"><span style="text-align:center;color:#5c6b64;font-weight:500">{{ h }}</span></sc-for>
+<sc-for list="{{ availRows }}" as="r" hint-placeholder-count="7"><span style="display:flex;align-items:center;font-weight:600">{{ r.day }}</span><sc-for list="{{ r.cells }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.toggle }}" aria-pressed="{{ c.pressed }}" aria-label="{{ c.aria }}" style="{{ c.style }}">{{ c.mark }}</button></sc-for></sc-for>
+</div></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px">
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Earliest start date<input type="date" value="{{ jStart }}" onChange="{{ set_jStart }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Languages you speak<input type="text" placeholder="English, Spanish…" value="{{ jLang }}" onChange="{{ set_jLang }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Are you 18 or older? *
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ j18Chips }}" as="c" hint-placeholder-count="2"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Are you legally authorized to work in the U.S.? *
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ jAuthChips }}" as="c" hint-placeholder-count="2"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Are you willing to complete a background check? *
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ jBgChips }}" as="c" hint-placeholder-count="2"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Can you lift up to 25 lbs and stand for long periods? *
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ jLiftChips }}" as="c" hint-placeholder-count="2"><button onClick="{{ c.onClick }}" style="{{ c.style }}">{{ c.label }}</button></sc-for></div>
+</div>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Cleaning experience<select value="{{ jExp }}" onChange="{{ set_jExp }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%;cursor:pointer"><option value="">Select one</option><option>No experience yet</option><option>Less than 1 year</option><option>1–3 years</option><option>3+ years</option></select></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Anything else we should know?<textarea rows="3" value="{{ jNotes }}" onChange="{{ set_jNotes }}" style="box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:12px 16px;font-family:'Jost',sans-serif;font-size:15px;color:#04523a;resize:vertical"></textarea></label>
+<sc-if value="{{ jMissing }}" hint-placeholder-val="{{ false }}"><span style="font-size:14px;color:#a3362b">{{ jMissing }}</span></sc-if>
+<div><button onClick="{{ submitJob }}" style="height:52px;padding:0 28px;border-radius:8px;border:2px solid rgba(255,255,255,.92);outline:1px solid #035c41;background:#035c41;color:#fff;font-family:'Jost',sans-serif;font-weight:500;font-size:17px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;background-image:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0) 55%,rgba(0,0,0,.10));box-shadow:inset 0 1px 0 rgba(255,255,255,.35), inset 0 -3px 0 rgba(0,0,0,.22), 0 5px 12px rgba(4,60,40,.28)">Submit application <span aria-hidden="true">→</span></button></div>
+</div>
+</sc-if>
+<sc-if value="{{ jobSent }}" hint-placeholder-val="{{ false }}">
+<div style="margin-top:28px;color:#04523a"><strong style="font-family:'Montserrat',sans-serif;font-size:22px">Application received</strong><p style="margin:8px 0 0;font-size:17px;line-height:1.5;color:#3f4f47">Thanks, {{ jName }}. We'll reach out at {{ jPhone }} about next steps.</p></div>
+</sc-if>
+</section>
+</sc-if>
+<sc-if value="{{ showGold }}" hint-placeholder-val="{{ false }}">
+<section aria-label="Midas Gold Program" style="padding:clamp(40px,6vw,88px) clamp(20px,4vw,54px) clamp(48px,6vw,88px);max-width:880px">
+<sc-if value="{{ isRes }}" hint-placeholder-val="{{ true }}">
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;color:var(--c-label,#b01424)">THE MIDAS GOLD PROGRAM</span>
+<h2 id="gold-title" style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(34px,4.2vw,56px);line-height:1.05;letter-spacing:-.03em;margin:14px 0 0;color:var(--c-head,#037a52)">Refer a friend.<br>Get <span class="midas-shimmer">$20.00 off.</span></h2>
+<p style="font-size:19px;line-height:1.55;margin:20px 0 0;max-width:560px;color:#3f4f47">Know someone who'd love a cleaner home? Send them our way. Once their first cleaning is complete, $20.00 comes off your next one.</p>
+<div style="margin-top:32px"><button onClick="{{ goFriendForm }}" style="height:52px;padding:0 26px;border-radius:8px;border:2px solid rgba(255,255,255,.92);outline:1px solid var(--c-btn,#035c41);background:var(--c-btn,#035c41);color:#fff;font-family:'Jost',sans-serif;font-weight:500;font-size:17px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;background-image:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0) 55%,rgba(0,0,0,.10));box-shadow:inset 0 1px 0 rgba(255,255,255,.35), inset 0 -3px 0 rgba(0,0,0,.22), 0 5px 12px rgba(4,60,40,.28)" style-hover="background:var(--c-btn-h,#037a52)">Refer a friend <span aria-hidden="true">→</span></button></div>
+<div style="margin-top:clamp(48px,6vw,80px);padding-top:clamp(40px,5vw,64px);border-top:1px solid #d9dedb">
+<p style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;color:#5c6b64;margin:0">HOW IT WORKS</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:32px 48px;margin-top:24px"><div><div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:15px;color:#8f6f1a">01</div><h3 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:20px;margin:8px 0 0;color:var(--c-ink,#04523a)">Refer</h3><p style="margin:6px 0 0;font-size:16px;line-height:1.5;color:#5c6b64">Send us a friend who could use a cleaner home.</p></div><div><div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:15px;color:#8f6f1a">02</div><h3 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:20px;margin:8px 0 0;color:var(--c-ink,#04523a)">They book</h3><p style="margin:6px 0 0;font-size:16px;line-height:1.5;color:#5c6b64">We reach out and schedule their first cleaning.</p></div><div><div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:15px;color:#8f6f1a">03</div><h3 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:20px;margin:8px 0 0;color:var(--c-ink,#04523a)">You save</h3><p style="margin:6px 0 0;font-size:16px;line-height:1.5;color:#5c6b64">$20.00 off your next cleaning once theirs is complete.</p></div></div>
+</div>
+<p style="margin:clamp(48px,6vw,80px) 0 0;padding-top:clamp(28px,3vw,40px);border-top:1px solid #d9dedb;font-size:14px;line-height:1.5;color:#5c6b64">One $20.00 credit per new client referred. The credit applies after your friend's first completed cleaning.</p>
+</sc-if>
+<sc-if value="{{ isCom }}" hint-placeholder-val="{{ false }}">
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;color:var(--c-label,#b01424)">THE MIDAS GOLD PROGRAM</span>
+<h2 id="gold-title-com" style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(34px,4.2vw,56px);line-height:1.05;letter-spacing:-.03em;margin:14px 0 0;color:var(--c-head,#037a52)">Refer a business.<br>Earn <span class="midas-shimmer">every year.</span></h2>
+<p style="font-size:19px;line-height:1.55;margin:20px 0 0;max-width:560px;color:#3f4f47">Earn at least 5% of the annual value of every business you refer, for as long as they stay with Midas.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px">
+<button onClick="{{ goReferForm }}" style="height:52px;padding:0 26px;border-radius:8px;border:2px solid rgba(255,255,255,.92);outline:1px solid var(--c-btn,#035c41);background:var(--c-btn,#035c41);color:#fff;font-family:'Jost',sans-serif;font-weight:500;font-size:17px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;background-image:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0) 55%,rgba(0,0,0,.10));box-shadow:inset 0 1px 0 rgba(255,255,255,.35), inset 0 -3px 0 rgba(0,0,0,.22), 0 5px 12px rgba(4,60,40,.28)" style-hover="background:var(--c-btn-h,#037a52)">Refer a business <span aria-hidden="true">→</span></button>
+<button onClick="{{ goPartnerForm }}" style="height:52px;padding:0 26px;border-radius:8px;border:2px solid rgba(255,255,255,.92);outline:1px solid var(--c-btn,#035c41);background:var(--c-btn,#035c41);color:#fff;font-family:'Jost',sans-serif;font-weight:500;font-size:17px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;background-image:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0) 55%,rgba(0,0,0,.10));box-shadow:inset 0 1px 0 rgba(255,255,255,.35), inset 0 -3px 0 rgba(0,0,0,.22), 0 5px 12px rgba(4,60,40,.28)" style-hover="background:var(--c-btn-h,#037a52)">Become a partner <span aria-hidden="true">→</span></button>
+</div>
+<div style="margin-top:clamp(48px,6vw,80px);padding-top:clamp(40px,5vw,64px);border-top:1px solid #d9dedb">
+<p style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;color:#5c6b64;margin:0">HOW IT WORKS</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:32px 48px;margin-top:24px"><div><div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:15px;color:#8f6f1a">01</div><h3 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:20px;margin:8px 0 0;color:var(--c-ink,#04523a)">Refer</h3><p style="margin:6px 0 0;font-size:16px;line-height:1.5;color:#5c6b64">Send us a business that needs cleaning or facility services.</p></div><div><div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:15px;color:#8f6f1a">02</div><h3 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:20px;margin:8px 0 0;color:var(--c-ink,#04523a)">We connect</h3><p style="margin:6px 0 0;font-size:16px;line-height:1.5;color:#5c6b64">We reach out and build them a tailored plan.</p></div><div><div style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:15px;color:#8f6f1a">03</div><h3 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:20px;margin:8px 0 0;color:var(--c-ink,#04523a)">You earn</h3><p style="margin:6px 0 0;font-size:16px;line-height:1.5;color:#5c6b64">When they sign on, you get paid every year they stay.</p></div></div>
+</div>
+<div style="margin-top:clamp(48px,6vw,80px);padding-top:clamp(40px,5vw,64px);border-top:1px solid #d9dedb">
+<p style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;color:#5c6b64;margin:0">YOUR RATE</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:32px 48px;margin-top:24px"><div><div style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:clamp(44px,4.6vw,64px);line-height:1;letter-spacing:-.04em;color:var(--c-stat,#035c41)">5%</div><p style="margin:10px 0 0;font-size:16px;color:var(--c-ink,#04523a);font-weight:600">Standard</p><p style="margin:2px 0 0;font-size:15px;color:#5c6b64">1–2 referrals closed</p></div><div><div style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:clamp(44px,4.6vw,64px);line-height:1;letter-spacing:-.04em;color:var(--c-stat,#035c41)">7%</div><p style="margin:10px 0 0;font-size:16px;color:var(--c-ink,#04523a);font-weight:600">Gold</p><p style="margin:2px 0 0;font-size:15px;color:#5c6b64">3–5 referrals closed</p></div><div><div style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:clamp(44px,4.6vw,64px);line-height:1;letter-spacing:-.04em;color:var(--c-stat,#035c41)">10%</div><p style="margin:10px 0 0;font-size:16px;color:var(--c-ink,#04523a);font-weight:600">Platinum</p><p style="margin:2px 0 0;font-size:15px;color:#5c6b64">6+ referrals closed</p></div></div>
+<p style="margin:32px 0 0;font-size:17px;line-height:1.55;color:#3f4f47">Example: refer a business that signs a <strong style="color:var(--c-ink,#04523a)">$2,000 a month</strong> contract and you earn <strong style="color:#8f6f1a">$1,200</strong> in year one at 5%.</p>
+</div>
+<p style="margin:clamp(48px,6vw,80px) 0 0;padding-top:clamp(28px,3vw,40px);border-top:1px solid #d9dedb;font-size:14px;line-height:1.5;color:#5c6b64">Referral agreements apply only to qualified leads and businesses that remain in good standing. Full terms are sent to partners for review and signature.</p>
+</sc-if>
+</section>
+</sc-if>
+<sc-if value="{{ goldModal }}" hint-placeholder-val="{{ false }}">
+<div onClick="{{ closeGold }}" style="position:fixed;inset:0;z-index:1000;background:rgba(3,40,28,.62);overflow-y:auto;padding:20px;box-sizing:border-box;display:flex;align-items:flex-start;justify-content:center">
+<div role="dialog" aria-modal="true" aria-labelledby="gold-modal-title" onClick="{{ stopClick }}" style="position:relative;width:100%;max-width:620px;margin:auto 0;background:#fff;border-radius:24px;box-shadow:0 30px 80px rgba(0,0,0,.4);padding:clamp(28px,4vw,44px);box-sizing:border-box;font-family:'Jost',sans-serif;color:#04523a">
+<button onClick="{{ closeGold }}" aria-label="Close form" style="position:absolute;top:16px;right:16px;width:40px;height:40px;border-radius:20px;border:1px solid #e3e5e3;background:#fff;color:#04523a;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center" style-hover="background:#f3f3f2">×</button>
+<sc-if value="{{ goldOpen }}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{ isPartnerForm }}" hint-placeholder-val="{{ false }}">
+<h3 id="gold-modal-title" style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:28px;letter-spacing:-.02em;margin:0;color:var(--c-head,#037a52);padding-right:40px">Partner sign-up</h3>
+<p style="margin:10px 0 0;font-size:16px;line-height:1.5;color:#3f4f47">Partners receive a personalized referral code and link to share with potential customers, making it easy for Midas to track referrals and reward you.</p>
+<div style="display:flex;flex-direction:column;gap:16px;margin-top:24px">
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Company *<input type="text" autocomplete="organization" placeholder="Company" value="{{ pCompany }}" onChange="{{ set_pCompany }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Full name *<input type="text" autocomplete="name" placeholder="Enter your full name" value="{{ pName }}" onChange="{{ set_pName }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Email *<input type="email" autocomplete="email" placeholder="your@email.com" value="{{ pEmail }}" onChange="{{ set_pEmail }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Phone<input type="tel" autocomplete="tel" placeholder="(202) 555-0123" value="{{ pPhone }}" onChange="{{ set_pPhone }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Job title<input type="text" autocomplete="organization-title" placeholder="Job title" value="{{ pTitle }}" onChange="{{ set_pTitle }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">LinkedIn profile<input type="url" placeholder="linkedin.com/in/yourname" value="{{ pLinkedin }}" onChange="{{ set_pLinkedin }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Who's in your network?<select value="{{ pNetwork }}" onChange="{{ set_pNetwork }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%;cursor:pointer"><option value="">Select one</option><option>Property managers or real estate</option><option>Business owners</option><option>Contractors or vendors</option><option>Churches or nonprofits</option><option>Other</option></select></label>
+</div>
+</sc-if>
+<sc-if value="{{ isFriendForm }}" hint-placeholder-val="{{ false }}">
+<h3 id="gold-modal-title" style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:28px;letter-spacing:-.02em;margin:0;color:var(--c-head,#037a52);padding-right:40px">Refer a friend</h3>
+<p style="margin:10px 0 0;font-size:16px;line-height:1.5;color:#3f4f47">Get $20.00 off your next cleaning once your friend's first cleaning is complete.</p>
+<div style="display:flex;flex-direction:column;gap:16px;margin-top:24px">
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Your name *<input type="text" placeholder="Jane Smith" value="{{ fName }}" onChange="{{ set_fName }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Your phone or email *<input type="text" placeholder="(202) 555-0123" value="{{ fContact }}" onChange="{{ set_fContact }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Friend’s name *<input type="text" placeholder="Their name" value="{{ fFriend }}" onChange="{{ set_fFriend }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Friend’s phone or email *<input type="text" placeholder="(202) 555-0199" value="{{ fFriendContact }}" onChange="{{ set_fFriendContact }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+</div>
+</sc-if>
+<sc-if value="{{ isReferForm }}" hint-placeholder-val="{{ true }}">
+<h3 id="gold-modal-title" style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:28px;letter-spacing:-.02em;margin:0;color:var(--c-head,#037a52);padding-right:40px">Refer a business</h3>
+<div style="display:flex;flex-direction:column;gap:16px;margin-top:20px">
+<h4 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:17px;margin:8px 0 0;color:#04523a">Company information</h4>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Company name *<input type="text" placeholder="Referred company name" value="{{ gBiz }}" onChange="{{ set_gBiz }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Primary contact’s name<input type="text" placeholder="Primary contact’s name" value="{{ gBizContact }}" onChange="{{ set_gBizContact }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Primary contact’s phone number<input type="tel" placeholder="Primary contact’s phone number" value="{{ gBizPhone }}" onChange="{{ set_gBizPhone }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Primary contact’s email address<input type="email" placeholder="Primary contact’s email address" value="{{ gBizEmail }}" onChange="{{ set_gBizEmail }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Primary contact’s position (optional)<input type="text" placeholder="Facilities manager, owner…" value="{{ gBizTitle }}" onChange="{{ set_gBizTitle }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Property address (optional)<input type="text" placeholder="Street, city, ZIP" value="{{ gBizAddress }}" onChange="{{ set_gBizAddress }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<h4 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:17px;margin:8px 0 0;color:#04523a;margin-top:16px">Your information</h4>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Your name *<input type="text" autocomplete="name" placeholder="Jane Smith" value="{{ gName }}" onChange="{{ set_gName }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Your phone or email *<input type="text" autocomplete="email" placeholder="(202) 555-0123" value="{{ gContact }}" onChange="{{ set_gContact }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+<label style="display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500">Partner referral code (if you have one)<input type="text" placeholder="MIDAS-XXXX" value="{{ gCode }}" onChange="{{ set_gCode }}" style="height:48px;box-sizing:border-box;border:1px solid #d9dcda;border-radius:8px;background:#fff;padding:0 16px;font-family:'Jost',sans-serif;font-weight:500;font-size:15px;color:#04523a;width:100%"></label>
+</div>
+</sc-if>
+<sc-if value="{{ gMissing }}" hint-placeholder-val="{{ false }}"><p style="font-size:14px;color:#a3362b;margin:14px 0 0">{{ gMissing }}</p></sc-if>
+<button onClick="{{ submitGold }}" style="height:52px;padding:0 26px;border-radius:8px;border:2px solid rgba(255,255,255,.92);outline:1px solid var(--c-btn,#035c41);background:var(--c-btn,#035c41);color:#fff;font-family:'Jost',sans-serif;font-weight:500;font-size:17px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;background-image:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0) 55%,rgba(0,0,0,.10));box-shadow:inset 0 1px 0 rgba(255,255,255,.35), inset 0 -3px 0 rgba(0,0,0,.22), 0 5px 12px rgba(4,60,40,.28);width:100%;margin-top:22px">{{ goldSubmitLabel }} <span aria-hidden="true">→</span></button>
+<p style="margin:14px 0 0;font-size:13px;line-height:1.5;color:#5c6b64">Referral agreements apply only to qualified leads and businesses that remain in good standing.</p>
+</sc-if>
+<sc-if value="{{ goldSent }}" hint-placeholder-val="{{ false }}">
+<div style="padding-right:40px"><strong style="font-family:'Montserrat',sans-serif;font-size:24px;color:var(--c-head,#037a52)">{{ goldDoneTitle }}</strong><p style="margin:10px 0 0;font-size:17px;line-height:1.5;color:#3f4f47">{{ goldDoneText }}</p><button onClick="{{ closeGold }}" style="height:52px;padding:0 26px;border-radius:8px;border:2px solid rgba(255,255,255,.92);outline:1px solid var(--c-btn,#035c41);background:var(--c-btn,#035c41);color:#fff;font-family:'Jost',sans-serif;font-weight:500;font-size:17px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;background-image:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0) 55%,rgba(0,0,0,.10));box-shadow:inset 0 1px 0 rgba(255,255,255,.35), inset 0 -3px 0 rgba(0,0,0,.22), 0 5px 12px rgba(4,60,40,.28);margin-top:22px">Done</button></div>
+</sc-if>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ bioOpen }}" hint-placeholder-val="{{ false }}">
+<div onClick="{{ closeBio }}" style="position:fixed;inset:0;z-index:1000;background:rgba(3,40,28,.62);display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box">
+<div role="dialog" aria-modal="true" aria-labelledby="bio-title" onClick="{{ stopClick }}" style="position:relative;width:100%;max-width:620px;max-height:calc(100vh - 40px);overflow:auto;background:#fff;border-radius:24px;box-shadow:0 30px 80px rgba(0,0,0,.4);padding:clamp(28px,4vw,44px);box-sizing:border-box;font-family:'Jost',sans-serif;color:var(--c-ink,#04523a)">
+<button onClick="{{ closeBio }}" aria-label="Close bio" style="position:absolute;top:16px;right:16px;width:40px;height:40px;border-radius:20px;border:1px solid #e3e5e3;background:#fff;color:var(--c-ink,#04523a);font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center" style-hover="background:#f3f3f2">×</button>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:20px 24px">
+<div style="flex:0 0 auto;width:132px;height:132px;border-radius:50%;border:7px solid transparent;background:linear-gradient(#e8ece9,#e8ece9) padding-box,conic-gradient(from 210deg,#8c6a10,#e9c252,#fff3c2,#d9a91f,#9b7413,#f2d06b,#fff8dc,#c8961a,#8c6a10) border-box;overflow:hidden;box-shadow:0 0 0 1px rgba(110,80,8,.55),0 10px 24px rgba(4,82,58,.2)"><img src="{{ bioImg }}" alt="{{ bioAlt }}" style="width:100%;height:100%;object-fit:cover;transform:scale(1.08);display:block"></div>
+<div style="flex:1 1 220px;min-width:0">
+<h3 id="bio-title" style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:28px;letter-spacing:-.02em;margin:0;color:var(--c-head,#037a52)">{{ bioName }}</h3>
+<span style="display:block;font-family:'Montserrat',sans-serif;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--c-label,#b01424);margin-top:8px">{{ bioRole }}</span>
+</div>
+</div>
+<p style="font-size:17px;line-height:1.6;margin:24px 0 0;color:#3f4f47;text-wrap:pretty">{{ bioText }}</p>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ contactOpen }}" hint-placeholder-val="{{ false }}">
+<div onClick="{{ closeContact }}" style="position:fixed;inset:0;z-index:1000;background:rgba(3,40,28,.62);display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box">
+<div role="dialog" aria-modal="true" aria-labelledby="contact-title" onClick="{{ stopClick }}" style="position:relative;width:100%;max-width:420px;background:#fff;border-radius:24px;box-shadow:0 30px 80px rgba(0,0,0,.4);padding:36px 32px 32px;box-sizing:border-box;font-family:'Jost',sans-serif;color:var(--c-ink,#04523a);text-align:center">
+<button onClick="{{ closeContact }}" aria-label="Close contact info" style="position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:20px;border:1px solid #e3e5e3;background:#fff;color:var(--c-ink,#04523a);font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center" style-hover="background:#f3f3f2">×</button>
+<div style="width:96px;height:96px;margin:0 auto;border-radius:50%;border:6px solid transparent;background:linear-gradient(#e8ece9,#e8ece9) padding-box,conic-gradient(from 210deg,#8c6a10,#e9c252,#fff3c2,#d9a91f,#9b7413,#f2d06b,#fff8dc,#c8961a,#8c6a10) border-box;overflow:hidden"><img src="{{ contactImg }}" alt="" style="width:100%;height:100%;object-fit:cover;transform:scale(1.08);display:block"></div>
+<h3 id="contact-title" style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:24px;letter-spacing:-.02em;margin:16px 0 0;color:var(--c-head,#037a52)">{{ contactName }}</h3>
+<span style="display:block;font-family:'Montserrat',sans-serif;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--c-label,#b01424);margin-top:6px">{{ contactRole }}</span>
+<div style="display:flex;flex-direction:column;gap:12px;margin-top:24px;text-align:left">
+<sc-if value="{{ contactPhone }}" hint-placeholder-val="{{ true }}"><a href="{{ contactTel }}" style="display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid #e3e5e3;border-radius:12px;color:var(--c-ink,#04523a)" style-hover="border-color:var(--c-head,#037a52)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="var(--c-head,#037a52)"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"></path></svg><span style="display:flex;flex-direction:column;line-height:1.3"><span style="font-size:13px;color:#5c6b64">Phone</span><span style="font-weight:500;font-size:17px">{{ contactPhone }}</span></span></a></sc-if>
+<a href="{{ contactMailto }}" style="display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid #e3e5e3;border-radius:12px;color:var(--c-ink,#04523a)" style-hover="border-color:var(--c-head,#037a52)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--c-head,#037a52)" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"></rect><path d="M3.5 6.5 12 13l8.5-6.5"></path></svg><span style="display:flex;flex-direction:column;line-height:1.3;min-width:0"><span style="font-size:13px;color:#5c6b64">Email</span><span style="font-weight:500;font-size:17px;overflow-wrap:anywhere">{{ contactEmail }}</span></span></a>
+</div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ showFooter }}" hint-placeholder-val="{{ true }}"><footer id="contact" style="padding:clamp(28px,4vw,48px) clamp(20px,4vw,54px) 28px;border-top:1px solid #e3e5e3">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px 40px">
+<div style="display:flex;flex-direction:column;gap:10px">
+<span style="font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;letter-spacing:.14em;color:var(--c-label,#b01424)">CONTACT US</span>
+<h2 style="font-family:'Montserrat',sans-serif;font-weight:700;font-size:clamp(26px,2.8vw,36px);line-height:1.1;letter-spacing:-.02em;margin:0;color:var(--c-head,#037a52);text-wrap:balance">Ready to experience the <span style="position:relative;display:inline-block;white-space:nowrap"><span class="midas-shimmer">Midas touch</span></span>?</h2>
+
+<div style="display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-top:10px"><a href="tel:+15717712261" style="display:flex;align-items:center;gap:14px;font-size:18px;color:var(--c-ink,#04523a)" style-hover="color:var(--c-head,#037a52)"><span style="flex:0 0 auto;width:22px;display:inline-flex;justify-content:center;color:var(--c-head,#037a52)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"></path></svg></span><span style="min-width:96px;font-size:14px;letter-spacing:.04em;color:#5c6b64">Call / Text</span><span style="font-weight:500">571-771-2261</span></a><button onClick="{{ copyWa }}" title="Tap to copy" aria-label="Copy WhatsApp username @midasfacilityservices" style="display:flex;align-items:center;gap:14px;font-size:18px;color:var(--c-ink,#04523a);padding:0;border:0;background:none;cursor:pointer;font-family:'Jost',sans-serif;text-align:left" style-hover="color:var(--c-head,#037a52)"><span style="flex:0 0 auto;width:22px;display:inline-flex;justify-content:center;color:var(--c-head,#037a52)"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.3-4.2a8.5 8.5 0 1 1 15.7-4.5z"></path><path fill="currentColor" stroke="none" d="M9.1 7.6c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.7 1.2 1.6 2 2.8 2.6.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.5-.1l1.6.8c.2.1.4.2.4.3.1.3 0 1.1-.4 1.5-.5.5-1.3.8-2 .6-1.2-.3-2.7-1-3.9-2.2-1.2-1.2-2-2.6-2.3-3.7-.2-.8.1-1.6.6-2.1.2-.3.5-.4.9-.5z"></path></svg></span><span style="min-width:96px;font-size:14px;letter-spacing:.04em;color:#5c6b64">WhatsApp</span><span style="font-weight:500">{{ waLabel }}</span></button><a href="mailto:info@midasfacilityservices.com" style="display:flex;align-items:center;gap:14px;font-size:18px;color:var(--c-ink,#04523a)" style-hover="color:var(--c-head,#037a52)"><span style="flex:0 0 auto;width:22px;display:inline-flex;justify-content:center;color:var(--c-head,#037a52)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="21" height="14" rx="2.5"></rect><path d="M3.5 6.5 12 13l8.5-6.5"></path></svg></span><span style="min-width:96px;font-size:14px;letter-spacing:.04em;color:#5c6b64">Email</span><span style="font-weight:500">info@midasfacilityservices.com</span></a></div>
+</div>
+<sc-if value="{{ notContact }}" hint-placeholder-val="{{ true }}"><a href="#book" onClick="{{ goBook }}" style="height:52px;padding:0 32px;white-space:nowrap;border-radius:8px;background:var(--c-btn,#035c41);color:#fff;font-weight:500;font-size:18px;display:inline-flex;align-items:center;gap:10px;background-image:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0) 55%,rgba(0,0,0,.10));box-shadow:inset 0 1px 0 rgba(255,255,255,.35), inset 0 -3px 0 rgba(0,0,0,.22), 0 5px 12px rgba(4,60,40,.28);text-shadow:0 -1px 0 rgba(0,0,0,.35);border:2px solid rgba(255,255,255,.92);outline:1px solid var(--c-btn,#035c41);outline-offset:0" style-hover="background:var(--c-btn-h,#037a52);color:#fff">{{ peopleCta }} <span>→</span></a></sc-if>
+</div>
+<div style="margin-top:32px;padding-top:18px;border-top:1px solid #e3e5e3;font-size:14px;color:#5c6b64">© 2026 Midas Facility Services LLC</div>
+</footer></sc-if>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;minimumBooking&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;min&quot;:0,&quot;max&quot;:2000,&quot;step&quot;:25,&quot;unit&quot;:&quot;$&quot;,&quot;default&quot;:200,&quot;tsType&quot;:&quot;number&quot;},&quot;startPage&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Home&quot;,&quot;Residential booking&quot;],&quot;default&quot;:&quot;Home&quot;,&quot;tsType&quot;:&quot;'Home' | 'Residential booking'&quot;},&quot;defaultMode&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Residential&quot;,&quot;Commercial&quot;],&quot;default&quot;:&quot;Residential&quot;,&quot;tsType&quot;:&quot;'Residential' | 'Commercial'&quot;}}">
+class Component extends DCLogic {
+  state = { mode: (this.props && this.props.defaultMode === 'Commercial' && this.props.startPage !== 'Residential booking' && !(typeof location !== 'undefined' && /residential-booking/.test(location.hash))) ? 'com' : 'res', step: 1, service: '', freq: '', ptype: '', beds: '2 bedrooms', baths: '1 bathroom', sqft: '2,500–10,000 sq ft', locs: '1 location', addons: [], date: '', time: '', biz: '', name: '', phone: '', email: '', address: '', notes: '', missing: '', pets: '', petNote: '', cond: '', access: '', accessNote: '', parking: '', focus: [], focusNote: '', heard: '', consent: true, cardNum: '', cardExp: '', cardCvc: '', cardZip: '', authorize: false, rest: '', prov: '', start: '', comAccess: '', comAccessNote: '', reqs: [], walk: '', comTitle: '', comHeard: '', comConsent: true, need: '', urg: '', issue: '', jName: '', jPhone: '', jEmail: '', jZip: '', jRole: 'Cleaner', jResume: '', jTrans: '', jDist: '', jType: '', jAvail: [], jExp: '', jNotes: '', jSent: false, jMissing: '', jStart: '', jLang: '', j18: '', jAuth: '', jBg: '', jLift: '', goldMonthly: 2000, goldRate: 5, goldForm: 'refer', gName: '', gContact: '', gBiz: '', gBizContact: '', gBizReach: '', gNotes: '', gBizPhone: '', gBizEmail: '', gBizTitle: '', gBizAddress: '', gCode: '', pTitle: '', pLinkedin: '', goldModal: false, fName: '', fContact: '', fFriend: '', fFriendContact: '', pName: '', pCompany: '', pPhone: '', pEmail: '', pNetwork: '', pVolume: '', goldSent: false, gMissing: '', bio: '', contact: '', page: ((this.props && this.props.startPage === 'Residential booking') || (typeof location !== 'undefined' && /residential-booking/.test(location.hash))) ? 'resbook' : 'home', waCopied: false, bookOpen: false, cName: '', cPhone: '', cEmail: '', cRole: '', cExp: '', cArea: '', cSent: false, cMissing: '', rName: '', rPhone: '', rFriend: '', rContact: '', rType: 'Home', rSent: false, rMissing: '' };
+  chip(on) {
+    return { height: 40, padding: '0 16px', borderRadius: 20, border: '1px solid ' + (on ? 'var(--c-deep,#035c41)' : '#d9dcda'), background: on ? 'var(--c-deep,#035c41)' : '#fff', color: on ? 'var(--c-on-deep,#f7f6f6)' : 'var(--c-ink,#04523a)', fontFamily: "'Jost',sans-serif", fontSize: 15, fontWeight: 500, cursor: 'pointer' };
+  }
+  renderVals() {
+    const s = this.state;
+    const com = s.mode === 'com';
+    const e = React.createElement;
+    const star = (left, top, size, delay) => e('span', { key: left, 'aria-hidden': true, style: { position: 'absolute', left, top, width: size, height: size, pointerEvents: 'none', animation: 'midasSparkle 7s ease-in-out ' + delay + 's infinite', opacity: 0,
+      background: 'radial-gradient(circle,#fff 0 18%,transparent 20%), linear-gradient(#fff6d8,#fff6d8) center/14% 100% no-repeat, linear-gradient(#fff6d8,#fff6d8) center/100% 14% no-repeat', filter: 'drop-shadow(0 0 4px #ffe9a8)' } });
+    const cleanWord = e('span', { style: { position: 'relative', display: 'inline-block' } },
+      e('span', { key: com ? 'c' : 'r', style: { display: 'inline-block', color: com ? '#b8942c' : '#d4af37', animation: 'midasShine 7s ease-in-out infinite' } }, com ? 'Handled.' : 'Cleaning.'),
+      star('38%', '-6%', 22, 3.4), star('86%', '18%', 16, 3.85), star('6%', '58%', 14, 2.95));
+    const set = k => ev => this.setState({ [k]: ev.target.value, missing: '' });
+    const pick = (k, opts) => opts.map(label => ({ label, style: this.chip(s[k] === label), onClick: () => this.setState({ [k]: label, missing: '' }) }));
+    const toBook = () => s.page === 'resbook' ? null : setTimeout(() => { const el = document.getElementById('book'); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 24, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }, 60);
+    const setMode = mode => () => { if (mode !== s.mode) this.setState({ mode, step: 1, service: '', freq: '', ptype: '', addons: [], time: '', missing: '', pets: '', access: '', prov: '', start: '', comAccess: '', reqs: [], focus: [] }); };
+    const tabStyle = on => ({ display: 'inline-flex', alignItems: 'center', gap: 8, height: 40, padding: '0 18px', borderRadius: 20, border: '1px solid ' + (on ? '#cfd3d0' : '#e3e5e3'), background: on ? '#fff' : 'transparent', boxShadow: on ? '0 2px 6px rgba(10,40,29,.08)' : 'none', fontFamily: "'Jost',sans-serif", fontSize: 15, fontWeight: on ? 600 : 400, color: 'var(--c-ink,#04523a)', cursor: 'pointer' });
+
+    const isFac = com && ['Junk removal', 'Grease and pumping', 'Plumbing', 'HVAC maintenance', 'Electrical work'].includes(s.service);
+    const MQ = (() => {
+      const HR = 30 * 1.15 * 1.05 / (1 - 0.42);
+      const sup = k => (k === 'standard' ? 25 : 35) * 1.05 / (1 - 0.42);
+      const r5 = n => Math.ceil(n / 5) * 5, $ = n => '$' + Math.round(n).toLocaleString();
+      const min = this.props.minimumBooking ?? 200;
+      const beds = s.beds === 'Studio' ? 0 : parseInt(s.beds) || 0;
+      const baths = parseFloat(s.baths) || 1, full = Math.floor(baths), half = baths - full > 0 ? 0.5 : 0;
+      const sv = s.service || '';
+      const kind = /Move|turnover/i.test(sv) ? 'move' : /Post-construction/i.test(sv) ? 'post' : /Deep|Seasonal|Special event/i.test(sv) ? 'deep' : 'standard';
+      const mult = { standard: 1, deep: 1.6, move: 1.9, post: 2.3 };
+      const cond = s.cond === 'Needs extra love' ? 1.15 : s.cond === 'Not cleaned in a while' ? 1.3 : 1;
+      const labor = (1.25 + 0.4 * beds + 0.6 * (full + half)) * HR * cond;
+      const price = k => labor * mult[k] + sup(k === 'standard' ? 'standard' : 'deep');
+      const ADD = { 'Oven': 35, 'Refrigerator': 35, 'Kitchen appliances': 40, 'Cabinets (inside & out)': 45, 'Walls': 50 };
+      const recurring = ['Weekly', 'Biweekly', 'Monthly'].includes(s.freq);
+      const disc = { Weekly: .15, Biweekly: .10, Monthly: .05 }[s.freq] || 0;
+      const pet = s.pets && s.pets !== 'None' ? 20 : 0;
+      const lines = []; let first, firstLabel, each = 0;
+      if (recurring) {
+        const firstKind = s.freq === 'Monthly' ? 'deep' : 'standard';
+        const freeAdds = ['Oven', 'Refrigerator'];
+        const adds = s.addons.filter(a => !freeAdds.includes(a));
+        first = Math.max(min, r5(price(s.freq === 'Monthly' ? 'deep' : 'standard') + adds.reduce((t, a) => t + (ADD[a] || 0), 0) + pet));
+        each = Math.max(min, r5(price('standard') * (1 - disc) + pet));
+        firstLabel = 'Your first visit · deep clean';
+        lines.push({ k: s.freq === 'Monthly' ? 'First visit: full deep clean' : 'First visit: deep clean for the price of a regular clean', v: $(first) });
+        lines.push({ k: 'Inside oven & fridge, first visit', v: 'Free' });
+        adds.forEach(a => lines.push({ k: a, v: 'Included' }));
+        lines.push({ k: s.freq + ' visits after (save ' + Math.round(disc * 100) + '%)', v: $(each) + ' each' });
+        if (s.freq === 'Weekly') lines.push({ k: 'Your 4th cleaning', v: 'Free' });
+      } else {
+        const adds = s.addons.reduce((t, a) => t + (ADD[a] || 0), 0);
+        first = Math.max(min, r5(price(kind) + adds + pet));
+        firstLabel = 'Your price';
+        lines.push({ k: (sv || 'Cleaning') + ' · ' + s.beds + ', ' + s.baths, v: $(r5(price(kind))) });
+        s.addons.forEach(a => lines.push({ k: a, v: $(ADD[a] || 0) }));
+        if (pet) lines.push({ k: 'Pet hair', v: $(pet) });
+        if (first === min && r5(price(kind) + adds + pet) <= min) lines.push({ k: 'Minimum visit', v: $(min) });
+      }
+      return { first, each, recurring, disc, firstLabel, lines, fmt: $ };
+    })();
+    const MQ_HOOK = 'https://services.leadconnectorhq.com/hooks/3vIYbz9iO9ufyCOTmkZH/webhook-trigger/1dcbf28e-d3c4-4f15-8cf1-9118f7159d04';
+    const MQ_BOOK = 'https://api.leadconnectorhq.com/widget/bookings/midas-home-cleaning';
+    const mqSend = d => { try { return fetch(MQ_HOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d), keepalive: true }).catch(() => {}); } catch (e) { return Promise.resolve(); } };
+    const mqName = n => { const p = (n || '').trim().split(/\s+/); return { first_name: p[0] || '', last_name: p.slice(1).join(' ') }; };
+    const mqZip = a => ((a || '').match(/\b\d{5}\b/) || [''])[0];
+    const mqBook = () => {
+      const nm = mqName(s.name);
+      const notes = ['Address: ' + s.address, 'Home: ' + s.ptype, 'Condition: ' + (s.cond || 'n/a'), 'Pets: ' + s.pets + (s.petNote ? ' (' + s.petNote + ')' : ''), 'Access: ' + s.access + (s.accessNote ? ' (' + s.accessNote + ')' : ''), 'Parking: ' + (s.parking || 'n/a'), 'Focus: ' + [...s.focus, s.focusNote].filter(Boolean).join(', '), 'Heard about us: ' + (s.heard || 'n/a'), s.notes ? 'Notes: ' + s.notes : ''].filter(Boolean).join(' | ');
+      const d = { ...nm, name: s.name, phone: s.phone, email: s.email, zip: mqZip(s.address), address: s.address, client_type: 'Residential', form_type: 'Residential booking', source: 'Midas website',
+        price: MQ.first, recurring_price: MQ.each || '', type: s.service, frequency: s.freq || 'One-time', bedrooms: s.beds, bathrooms: s.baths, sqft_range: s.ptype, extras: s.addons.join(', '), notes };
+      this.setState({ missing: 'One moment, opening the calendar…' });
+      const q = new URLSearchParams({ first_name: nm.first_name, last_name: nm.last_name, email: s.email, phone: s.phone });
+      const go = () => { window.top.location.href = MQ_BOOK + '?' + q.toString(); };
+      Promise.race([mqSend(d), new Promise(r => setTimeout(r, 2500))]).then(go, go);
+    };
+    window.__mqForm = (kind, st) => {
+      const pick = (...k) => k.map(x => st[x]).find(Boolean) || '';
+      const nm = mqName(pick('name', 'gName', 'fName', 'pName', 'jName', 'cName', 'rName'));
+      const contact = pick('email', 'pEmail', 'jEmail', 'cEmail', 'gContact', 'fContact', 'rContact');
+      const phone = pick('phone', 'pPhone', 'jPhone', 'cPhone', 'rPhone');
+      const skip = /^card|authorize|missing|Missing|Sent|Open|modal|Modal|bio|contact$|page|mode|step/;
+      const detail = Object.keys(st).filter(k => !skip.test(k) && st[k] !== '' && st[k] !== false && !(Array.isArray(st[k]) && !st[k].length)).map(k => k + ': ' + (Array.isArray(st[k]) ? st[k].join(', ') : st[k])).join(' | ');
+      mqSend({ ...nm, name: nm.first_name + (nm.last_name ? ' ' + nm.last_name : ''), phone, email: /@/.test(contact) ? contact : '', zip: mqZip(st.address || st.jZip || ''), client_type: kind === 'Commercial request' ? 'Commercial' : 'Other', form_type: kind, source: 'Midas website', type: kind, price: '', frequency: st.freq || '', notes: detail.slice(0, 3500) });
+    };
+    const required = {
+      1: [[s.service, 'a service'], [isFac || s.freq, 'how often'], [s.ptype, com ? 'your property type' : 'your home type'], ...(com ? (isFac ? [[s.need, 'what you need'], [s.urg, 'how urgent it is'], [s.issue, 'a short description']] : [[s.prov, 'your current cleaning setup'], [s.start, 'when you want to start']]) : [[s.pets, 'whether you have pets'], [s.pets === 'None' || s.petNote, 'a note about your pets']])],
+      2: [...(com ? [[s.date, 'a date'], [s.time, 'a time']] : []), ...(com ? [[s.comAccess, 'after-hours access'], [s.comAccess === 'Someone on site' || s.comAccessNote, 'access instructions']] : [[s.access, 'how we will get in'], [s.access === 'I will be home' || s.accessNote, 'entry instructions']])],
+      4: [],
+      3: com ? [[s.biz, 'your business name'], [s.name, 'your name'], [s.phone, 'your phone'], [s.address, 'the property address']] : [[s.name, 'your name'], [s.phone, 'your phone'], [s.address, 'your address']],
+    };
+    const next = () => {
+      const miss = (required[s.step] || []).filter(r => !r[0]).map(r => r[1]);
+      if (miss.length) return this.setState({ missing: 'Please add ' + miss.join(', ') + '.' });
+      if (!com && s.step === 4) return mqBook();
+      if (com && s.step === 3) window.__mqForm('Commercial request', s);
+      this.setState({ step: s.step + 1, missing: '' });
+    };
+
+    const ctaBtn = () => ({ marginTop: 26, height: 50, border: '2px solid rgba(255,255,255,.92)', outline: '1px solid var(--c-btn,#035c41)', borderRadius: 8, background: 'var(--c-btn,#035c41)', color: '#fff', fontFamily: "'Jost',sans-serif", fontWeight: 500, fontSize: 17, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10, whiteSpace: 'nowrap', padding: '0 16px',
+      backgroundImage: 'linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0) 55%,rgba(0,0,0,.10))',
+      boxShadow: 'inset 0 1px 0 rgba(255,255,255,.35), inset 0 -3px 0 rgba(0,0,0,.22), 0 5px 12px rgba(0,30,20,.3)',
+      textShadow: '0 -1px 0 rgba(0,0,0,.35)' });
+    const card = (name, cadence, perks, featured, badge, cta, choose) => ({
+      name, cadence, perks, badge: badge || '', cta, choose,
+      tick: featured ? 'var(--c-acc,#d4af37)' : 'var(--c-head,#037a52)', pad: perks.length ? '20px 0 0' : '0', rule: !perks.length ? 'none' : (featured && !com) ? '1px solid rgba(255,255,255,.2)' : '1px solid #e3e5e3',
+      card: { position: 'relative', display: 'flex', flexDirection: 'column', padding: '32px 28px 28px', borderRadius: 20, background: (featured && !com) ? 'var(--c-deep,#035c41)' : '#fff', color: (featured && !com) ? 'var(--c-on-deep,#f7f6f6)' : 'var(--c-ink,#04523a)', boxShadow: featured ? (com ? '0 0 0 1px #d4af37, 0 18px 40px rgba(4,82,58,.12)' : '0 24px 50px rgba(3,92,65,.35)') : '0 10px 30px rgba(4,82,58,.08)', border: featured ? (com ? '2px solid #d4af37' : '0') : '1px solid #e3e5e3' },
+      btn: ctaBtn(featured),
+    });
+    const choosePlan = freq => () => { this.setState({ bookOpen: true, page: s.page === 'resbook' ? 'resbook' : 'home', step: 1, freq, service: s.service || 'Deep cleaning', addons: [...new Set([...s.addons, 'Oven', 'Refrigerator'])], missing: '' }); toBook(); };
+    const startCom = () => { this.setState({ bookOpen: true, page: s.page === 'resbook' ? 'resbook' : 'home', step: 1, service: s.service || 'Commercial / office cleaning', missing: '' }); toBook(); };
+
+    const resCards = [
+      card('Monthly', 'One cleaning a month · 3-month minimum', ['Your first visit is a full deep clean', 'Inside of your oven and fridge cleaned free', 'Regular cleans every month after'], false, '', 'Choose Monthly', choosePlan('Monthly')),
+      card('Biweekly', 'Every two weeks · 4-visit minimum', ['A deep clean on your first visit — for the price of a regular clean', 'Inside of your oven and fridge cleaned free', 'Regular cleans every two weeks after'], true, 'MOST POPULAR', 'Choose Biweekly', choosePlan('Biweekly')),
+      card('Weekly', 'Every week · 8-visit minimum', ['A deep clean on your first visit — for the price of a regular clean', 'Inside of your oven and fridge cleaned free', 'Your 4th cleaning is completely free', 'Regular cleans every week after'], false, '', 'Choose Weekly', choosePlan('Weekly')),
+    ];
+    const comCards = [
+      card('Your First Cleaning Is Free', 'See our quality, professionalism, and attention to detail before you commit, on us.', ['Complimentary for eligible commercial properties', 'No obligation to continue'], true, 'START HERE', 'Book Your Free Cleaning', startCom),
+      card('Exclusive Member Pricing', 'After six months, unlock preferred pricing on turnover and post-construction cleaning, window washing, junk removal, plumbing, HVAC, and electrical work, all through one partner.', [], false, '', 'Get Started', startCom),
+      card('Midas Connect Pro, Free', 'Your online portal for scheduling, extra cleaning requests, maintenance issues, and live updates, a $750+ a year value at no cost.', [], false, '', 'Get Started', startCom),
+    ];
+
+    const resGroups = [
+      { label: 'Core services', items: ['Standard home / maid service', 'Deep cleaning', 'Recurring cleaning', 'One-time cleaning', 'Occasional cleaning', 'Move-in cleaning', 'Move-out cleaning', 'Apartment & condo cleaning'] },
+      { label: 'Specialty services', items: ['Post-construction cleaning', 'Seasonal & holiday cleaning', 'Special event cleaning', 'Eco-friendly / green cleaning', 'Rental property turnover', 'Home organization'] },
+    ];
+    const comGroups = [
+      { label: 'Cleaning', items: ['Commercial / office cleaning', 'Recurring janitorial', 'Deep cleaning', 'Property turnover cleaning', 'Post-construction cleaning', 'Window washing'] },
+      { label: 'Facility services', items: ['Junk removal', 'Grease and pumping', 'Plumbing', 'HVAC maintenance', 'Electrical work'] },
+    ];
+
+    return {
+      cleanWord,
+      isRes: !com, isCom: com,
+      theme: com ? { '--c-head': '#1f2a27', '--c-ink': '#2b3633', '--c-deep': '#1f2a27', '--c-label': '#8f6f1a', '--c-cta': '#1f2a27', '--c-cta-t': '#ffffff', '--c-cta-h': '#34423e', '--c-page': '#1a2320', '--c-ovl': 'rgba(20,28,25,.55)', '--c-frame': 'rgba(15,22,20,.82)', '--c-acc': '#d4af37', '--c-on-acc': '#1f2a27', '--c-on-deep': '#ffffff', '--c-on-deep2': '#d5dbd8', '--c-team-bg': '#fff', '--c-team-bd': '2px solid #d4af37', '--c-team-t': '#1f2a27', '--c-team-t2': '#4a5a55', '--c-team-acc': '#8f6f1a', '--c-rib2': '#1a2320', '--c-rib3': '#232e2b', '--c-btn': '#1f2a27', '--c-btn-h': '#34423e', '--c-stat': '#1f2a27', '--c-stat2': '#8f6f1a' }
+                   : { '--c-head': '#037a52', '--c-ink': '#04523a', '--c-deep': '#035c41', '--c-label': '#b01424', '--c-cta': '#b01424', '--c-cta-t': '#fff4e6', '--c-cta-h': '#c8192c', '--c-page': '#03442f', '--c-ovl': 'rgba(3,114,76,.38)', '--c-frame': 'rgba(2,62,44,.75)', '--c-acc': '#d4af37', '--c-on-acc': '#04523a', '--c-on-deep': '#f7f6f6', '--c-on-deep2': '#dfe5e1' },
+      navOffer: com ? 'Member Benefits' : 'Holiday Bundle',
+      servicesLabel: com ? 'WHAT WE HANDLE' : 'WHAT WE CLEAN',
+      servicesTitle: com ? 'Every facility need, handled by one trusted partner' : 'Every corner of your home, on your schedule',
+      servicesNote: com ? 'Facility services are available at preferred member pricing once you\'ve been a Midas cleaning client for six months.' : '',
+      aboutTitle: com ? 'More than a service provider, the partner businesses depend on' : 'A higher standard of cleaning, for the place you call home',
+      aboutText: com ? 'Our mission is to give businesses the freedom to focus on what they do best, by delivering reliable, high-quality facility services they never have to think twice about.' : 'Midas brings the same care and consistency businesses across the DMV rely on to your home, so you can spend less time cleaning and more time on what matters.',
+      h1a: com ? 'Your Facility,' : 'A Higher', h1b: com ? 'Expertly' : 'Standard of',
+      headerCta: com ? 'Request a Walkthrough' : 'Book Now',
+      modeTabs: [
+        { label: 'Residential', icon: 'M3 11 12 3l9 8M5 9.5V21h5v-6h4v6h5V9.5', style: tabStyle(!com), pressed: com ? 'false' : 'true', select: setMode('res') },
+        { label: 'Commercial', icon: 'M4 21V5l8-2v18M12 8h8v13M2 21h20M7 8h2M7 12h2M7 16h2M15 12h2M15 16h2', style: tabStyle(com), pressed: com ? 'true' : 'false', select: setMode('com') },
+      ],
+      ribbonText: com ? 'Your First Commercial Cleaning Is Free' : 'Our 30-Day Holiday & New Year Special',
+      ribbonCta: com ? 'See member benefits' : 'See the bundle',
+      heroSub: com ? 'Commercial cleaning with exclusive member benefits, simpler facility management, and lower operating costs across the DMV.' : 'Premium residential cleaning for homes across DC, Maryland, Virginia & Baltimore.',
+      perks: com ? [
+        { label: 'One Trusted Partner', icon: 'M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3zM8.5 12l2.5 2.5 4.5-5' },
+        { label: 'Proactive Communication', icon: 'M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12zM8.5 12h.01M12 12h.01M15.5 12h.01' },
+        { label: 'Preventative Maintenance', icon: 'M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z' },
+        { label: '24/7 Customer Support', icon: 'M4 14v-3a8 8 0 0 1 16 0v3M4 14h3v5H4zM17 14h3v5h-3zM20 19a3 3 0 0 1-3 3h-4' },
+      ] : [
+        { label: 'Vetted Professionals', icon: 'M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3zM8.5 12l2.5 2.5 4.5-5' },
+        { label: 'Flexible Scheduling', icon: 'M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M8 14h1M11.5 14h1M15 14h1M8 17h1M11.5 17h1M15 17h1' },
+        { label: 'Cost-Efficient Solutions', icon: 'M4 21h16M5 15h3v5H5zM10.5 11h3v9h-3zM16 6h3v14h-3z' },
+        { label: 'Healthier, Safer Spaces', icon: 'M4 20c2-6 6-10 15-15 0 9-5 14-11 14-1.5 0-3-.5-4-1M4 20l8-8' },
+      ],
+
+      formTitle: com ? (isFac ? 'Request Facility Service' : 'Request a Walkthrough') : 'Book Your Cleaning',
+      formIntro: com ? 'Tell us about your facility, and we\'ll schedule a walkthrough and your complimentary first cleaning.' : 'Tell us about your home and get your exact price instantly. Then pick a time that works for you.',
+      s1: s.step === 1, s2: s.step === 2, s3: s.step === 3, s4: !com && s.step === 4, done: s.step > (com ? 3 : 4), inForm: s.step <= (com ? 3 : 4),
+      isResForm: !com, isComForm: com, isFacility: isFac, notFacility: !isFac,
+      needChips: pick('need', ['Repair', 'Installation', 'Maintenance plan', 'Inspection or quote']),
+      urgChips: pick('urg', ['Emergency (today)', 'Within a week', 'Flexible']),
+      issue: s.issue, set_issue: ev => this.setState({ issue: ev.target.value, missing: '' }),
+      issuePh: s.service === 'HVAC maintenance' ? 'Unit type, what it is doing, last service date…' : s.service === 'Plumbing' ? 'Leak, clog, fixture, water heater…' : s.service === 'Electrical work' ? 'Outlets, lighting, panel, what is not working…' : s.service === 'Junk removal' ? 'What needs to go and roughly how much…' : 'Tell us what you need…',
+      walkLabel: isFac ? 'Best time for a site visit' : 'Best time for a walkthrough',
+      restChips: pick('rest', ['1–2', '3–5', '6–10', '10+']),
+      provChips: pick('prov', ['In-house staff', 'Another cleaning company', 'No regular cleaning']),
+      startChips: pick('start', ['As soon as possible', 'Within 30 days', '1–3 months', 'Just exploring']),
+      comAccessChips: pick('comAccess', ['Key or fob provided', 'Alarm code', 'Security desk', 'Someone on site', 'Other']), showComAccessNote: !!s.comAccess && s.comAccess !== 'Someone on site',
+      reqChips: ['Green products', 'Background checks or badging', 'Certificate of insurance', 'Medical or OSHA standards', 'Weekend service'].map(label => { const on = s.reqs.includes(label); return { label, style: this.chip(on), onClick: () => this.setState(p => ({ reqs: on ? p.reqs.filter(x => x !== label) : [...p.reqs, label] })) }; }),
+      walkChips: pick('walk', ['Morning', 'Midday', 'Afternoon']),
+      ...(() => { const o = {}; ['comAccessNote', 'comTitle', 'comHeard'].forEach(k => { o[k] = s[k]; o['set_' + k] = ev => this.setState({ [k]: ev.target.value, missing: '' }); }); return o; })(),
+      comConsent: s.comConsent, toggleComConsent: () => this.setState({ comConsent: !s.comConsent }),
+      qFirst: MQ.fmt(MQ.first), qFirstLabel: MQ.firstLabel, qHasEach: MQ.recurring, qEachLine: MQ.recurring ? 'Then ' + MQ.fmt(MQ.each) + ' per ' + ({ Weekly: 'weekly', Biweekly: 'biweekly', Monthly: 'monthly' }[s.freq]) + ' visit' : '', qLines: MQ.lines,
+      minLine: 'All home cleanings have a $' + (this.props.minimumBooking ?? 200) + ' minimum.',
+      petChips: pick('pets', ['None', 'Dog', 'Cat', 'Other']), showPetNote: !!s.pets && s.pets !== 'None',
+      condChips: pick('cond', ['Regular upkeep', 'Needs extra love', 'Not cleaned in a while']),
+      accessChips: pick('access', ['I will be home', 'Lockbox or key', 'Door code', 'Front desk or concierge', 'Other']), showAccessNote: !!s.access && s.access !== 'I will be home',
+      parkChips: pick('parking', ['Driveway', 'Street', 'Paid garage', 'Visitor pass needed']),
+      focusChips: ['Kitchen', 'Bathrooms', 'Floors', 'Baseboards', 'Inside windows', 'Other'].map(label => { const on = s.focus.includes(label); return { label, style: this.chip(on), onClick: () => this.setState(p => ({ focus: on ? p.focus.filter(x => x !== label) : [...p.focus, label] })) }; }),
+      showFocusNote: s.focus.includes('Other'),
+      ...(() => { const o = {}; ['petNote', 'accessNote', 'focusNote', 'heard', 'cardNum', 'cardExp', 'cardCvc', 'cardZip'].forEach(k => { o[k] = s[k]; o['set_' + k] = ev => this.setState({ [k]: ev.target.value, missing: '' }); }); return o; })(),
+      consent: s.consent, toggleConsent: () => this.setState({ consent: !s.consent }),
+      authorize: s.authorize, toggleAuthorize: () => this.setState({ authorize: !s.authorize, missing: '' }),
+      payHead: (s.freq === 'One-time' || !s.freq) ? '1/3 deposit today · Balance after your clean' : 'No charge today · We charge after each visit',
+      payNote: (s.freq === 'One-time' || !s.freq) ? 'A deposit of one-third of your booking, rounded to the nearest dollar, holds your spot and is credited toward your total. We charge the remaining balance once your clean is complete.' : 'We save your card securely and charge it after each completed visit. Your plan minimum applies.',
+      authText: (s.freq === 'One-time' || !s.freq) ? 'I authorize Midas Facility Services to charge this card a deposit of one-third of my booking today and the remaining balance after my cleaning.' : 'I authorize Midas Facility Services to save this card and charge it after each completed cleaning on my plan.',
+      stepLabel: (com ? ['', 'Step 1 of 3 · Your facility', 'Step 2 of 3 · Access & scheduling', 'Step 3 of 3 · Your details'] : ['', 'Step 1 of 4 · Your home', 'Step 2 of 4 · Access & timing', 'Step 3 of 4 · Your details', 'Step 4 of 4 · Your price'])[s.step] || '',
+      pct: Math.round(Math.min(s.step, com ? 3 : 4) / (com ? 3 : 4) * 100) + '%',
+      canBack: s.step > 1,
+      back: () => this.setState({ step: s.step - 1, missing: '' }),
+      next, nextLabel: com ? (s.step === 3 ? (isFac ? 'Request Service' : 'Request My Walkthrough') : 'Next') : (s.step === 4 ? 'Pick My Time & Save Card' : s.step === 3 ? 'See My Price' : 'Next'),
+      missing: s.missing,
+      service: s.service, setService: set('service'), serviceGroups: com ? comGroups : resGroups,
+      freqChips: pick('freq', com ? ['One-time', 'Weekly', '2–3× a week', 'Nightly', 'Monthly'] : ['One-time', 'Weekly', 'Biweekly', 'Monthly']),
+      typeLabel: com ? 'Property type *' : 'Home type *',
+      typeChips: pick('ptype', com ? ['Office', 'Retail', 'Medical', 'Restaurant', 'Multifamily / Property mgmt', 'Industrial', 'Other'] : ['House', 'Apartment / Condo', 'Townhouse']),
+      sizeSelects: com ? [
+        { label: 'Approx. size', value: s.sqft, onChange: set('sqft'), options: ['Under 2,500 sq ft', '2,500–10,000 sq ft', '10,000–25,000 sq ft', '25,000–50,000 sq ft', '50,000+ sq ft'] },
+        { label: 'Locations', value: s.locs, onChange: set('locs'), options: ['1 location', '2–3 locations', '4+ locations'] },
+      ] : [
+        { label: 'Bedrooms', value: s.beds, onChange: set('beds'), options: ['Studio', '1 bedroom', '2 bedrooms', '3 bedrooms', '4 bedrooms', '5+ bedrooms'] },
+        { label: 'Bathrooms', value: s.baths, onChange: set('baths'), options: ['1 bathroom', '1.5 bathrooms', '2 bathrooms', '2.5 bathrooms', '3 bathrooms', '4+ bathrooms'] },
+      ],
+      addonLabel: com ? 'Also interested in' : 'Add-ons',
+      addonChips: (com ? ['Window washing', 'Junk removal', 'Turnover cleaning', 'HVAC maintenance', 'Plumbing', 'Electrical work'] : ['Oven', 'Refrigerator', 'Kitchen appliances', 'Cabinets (inside & out)', 'Walls']).map(label => {
+        const on = s.addons.includes(label);
+        return { label, style: this.chip(on), onClick: () => this.setState(p => ({ addons: on ? p.addons.filter(x => x !== label) : [...p.addons, label] })) };
+      }),
+      dateLabel: com ? (isFac ? 'Preferred service date *' : 'Preferred first cleaning date *') : 'Preferred date *',
+      date: s.date, setDate: set('date'),
+      timeLabel: com ? 'Preferred time *' : 'Arrival window *',
+      timeChips: pick('time', com ? ['Before business hours', 'During business hours', 'After hours'] : ['Morning 8–11', 'Midday 11–2', 'Afternoon 2–5']),
+      contactInputs: com ? [
+        { label: 'Business name *', type: 'text', placeholder: 'Company or property name', value: s.biz, onChange: set('biz') },
+        { label: 'Your name *', type: 'text', placeholder: 'Jane Smith', value: s.name, onChange: set('name') },
+        { label: 'Phone *', type: 'tel', placeholder: '(202) 555-0123', value: s.phone, onChange: set('phone') },
+        { label: 'Work email', type: 'email', placeholder: 'you@company.com', value: s.email, onChange: set('email') },
+        { label: 'Property address *', type: 'text', placeholder: 'Street, city, ZIP', value: s.address, onChange: set('address') },
+      ] : [
+        { label: 'Full name *', type: 'text', placeholder: 'Jane Smith', value: s.name, onChange: set('name') },
+        { label: 'Phone *', type: 'tel', placeholder: '(202) 555-0123', value: s.phone, onChange: set('phone') },
+        { label: 'Email', type: 'email', placeholder: 'you@email.com', value: s.email, onChange: set('email') },
+        { label: 'Home address *', type: 'text', placeholder: 'Street, city, ZIP', value: s.address, onChange: set('address') },
+      ],
+      notesPh: com ? 'Access instructions, hours, special requirements…' : 'Pets, parking, access codes…',
+      notes: s.notes, setNotes: set('notes'),
+      doneTitle: com ? (isFac ? 'Service request received' : 'Walkthrough requested') : 'Booking requested',
+      summary: com
+        ? isFac ? s.service + ' · ' + s.need + ' · ' + s.urg + ' · ' + s.ptype + ', ' + s.sqft + ' · ' + s.date + ', ' + s.time + '. We\'ll reach out at ' + s.phone + ' to schedule a site visit and quote.'
+        : s.service + ' · ' + s.freq + ' · ' + s.ptype + ', ' + s.sqft + ', ' + s.locs + (s.addons.length ? ' · Also: ' + s.addons.join(', ') : '') + ' · ' + s.date + ', ' + s.time + '. We\'ll reach out at ' + s.phone + ' to confirm eligibility and your first cleaning.'
+        : s.service + ' · ' + s.freq + ' · ' + s.ptype + ', ' + s.beds + ', ' + s.baths + (s.addons.length ? ' · + ' + s.addons.join(', ') : '') + ' · ' + s.date + ', ' + s.time + '. We\'ll reach out at ' + s.phone + ' to confirm.',
+
+      offerLabel: com ? 'THREE BENEFITS OF BEING A MIDAS CLIENT' : 'HOLIDAY & NEW YEAR BUNDLE',
+      offerTitle: com ? 'More than commercial cleaning, a partner for your whole facility' : 'Close out the year clean, and start the new one cleaner',
+      offerIntro: com ? 'Every Midas commercial client gets discounted add-on services, 24/7 support, and a dedicated app for managing work, so you can focus on your customers.' : 'Lock in a recurring plan with our Holiday & New Year Bundle, and your first visit comes loaded with extras, on us.',
+      cards: com ? comCards : resCards,
+      offerFine: com ? 'Free first cleaning applies to eligible commercial properties, and member pricing is available to active clients after six months.' : 'Holiday & New Year Bundle plans require the minimum number of visits shown. Extras apply to your first visit unless noted.',
+
+      serviceList: com ? [
+        { label: 'Cleaning', items: ['Commercial and office cleaning', 'Recurring janitorial', 'Deep cleaning', 'Property turnover cleaning', 'Post-construction cleaning', 'Window washing'] },
+        { label: 'Facility services', items: ['Junk removal', 'Grease and pumping', 'Plumbing', 'HVAC maintenance', 'Electrical work'] },
+      ] : [
+        { label: 'Core services', items: ['Recurring cleaning, weekly, biweekly, or monthly', 'One-time cleaning', 'Occasional cleaning', 'Standard home or maid service', 'Deep cleaning', 'Move-in cleaning', 'Move-out cleaning', 'Apartment and condo cleaning'] },
+        { label: 'Specialty services', items: ['Post-construction cleaning', 'Seasonal and holiday cleaning', 'Special event cleaning, before or after parties', 'Eco-friendly or green cleaning', 'Rental property turnovers between tenants', 'Home organization'] },
+        { label: 'Add-ons', items: ['Oven cleaning', 'Refrigerator cleaning', 'Kitchen appliance cleaning', 'Cabinet cleaning, inside and out', 'Wall cleaning'] },
+      ],
+      withoutList: [
+        { t: 'Vendor chaos.', d: 'Managing multiple contractors takes time and energy.' },
+        { t: 'Delayed maintenance.', d: 'Slow responses lead to bigger problems and disruptions.' },
+        { t: 'Higher operating costs.', d: 'Reactive fixes and inefficiencies drive costs up.' },
+        { t: 'Lost productivity.', d: 'Your team gets pulled away from what really matters.' },
+      ],
+      withList: [
+        { t: 'One trusted partner.', d: 'One point of contact for every service.' },
+        { t: 'Proactive communication.', d: 'Real-time updates and clear communication, always.' },
+        { t: 'Preventative maintenance.', d: 'Prevent issues before they happen and reduce costs.' },
+        { t: 'Focus on what matters.', d: 'We handle the details so you can focus on your priorities.' },
+      ],
+      areas: com ? ['Washington, DC', "Prince George's County", 'Montgomery County', 'Arlington County', 'Loudoun County', 'Northern Virginia', 'Surrounding DMV'] : ['Washington, DC', 'Maryland', 'Virginia', 'Baltimore'],
+
+      peopleA: com ? 'Your facility,' : 'Trusted hands in',
+      peopleB: com ? 'handled.' : 'your home.',
+      peopleText: com ? 'Let us take care of your facility, so you can take care of business, with reliable, high-quality service you never have to think twice about.' : 'Every Midas cleaner is background-checked, trained in-house, and treats your home with the same care as their own.',
+      peopleCta: com ? 'Request a Walkthrough' : 'Book a Cleaning',
+      ...(() => {
+        const pg = s.page;
+        const go = to => ev => { if (ev && ev.preventDefault) ev.preventDefault(); this.setState({ page: to, bio: '', contact: '' }); window.scrollTo(0, 0); };
+        const items = [['home', 'Home'], ['team', 'Our Leadership'], ['about', 'About Us'], ['services', 'Services'], ['offer', com ? 'Member Benefits' : 'Holiday Bundle'], ['gold', 'Gold Program'], ['careers', 'Careers'], ['contact', 'Contact Us']];
+        return {
+          isHome: pg === 'home' || pg === 'resbook', notHome: pg !== 'home' && pg !== 'resbook', isResBook: pg === 'resbook', showPerks: pg === 'home', showFooter: pg !== 'resbook', showToggle: pg !== 'resbook', showNav: pg !== 'resbook', showHeroLeft: pg !== 'resbook',
+          showCareers: pg === 'careers', showGold: pg === 'gold',
+          ...(() => {
+            const o = {}, fmt = n => '$' + Math.round(n).toLocaleString('en-US');
+            ['gName', 'gContact', 'gBiz', 'gBizContact', 'gBizPhone', 'gBizEmail', 'gBizTitle', 'gBizAddress', 'gCode', 'fName', 'fContact', 'fFriend', 'fFriendContact', 'pName', 'pCompany', 'pPhone', 'pEmail', 'pTitle', 'pLinkedin', 'pNetwork'].forEach(k => { o[k] = s[k]; o['set_' + k] = ev => this.setState({ [k]: ev.target.value, gMissing: '' }); });
+            o.goldMonthly = s.goldMonthly; o.setGoldMonthly = ev => this.setState({ goldMonthly: Number(ev.target.value) });
+            o.calcMonthly = fmt(s.goldMonthly); o.calcAnnual = fmt(s.goldMonthly * 12); o.calcYou = fmt(s.goldMonthly * 12 * s.goldRate / 100); o.calcRate = s.goldRate + '%';
+            o.rateChips = [[5, 'Standard 5%'], [7, 'Gold 7%'], [10, 'Platinum 10%']].map(([r, label]) => ({ label, style: this.chip(s.goldRate === r), onClick: () => this.setState({ goldRate: r }) }));
+            const toForm = f => () => this.setState({ goldForm: f, goldModal: true, goldSent: false, gMissing: '' });
+            o.goldModal = !!s.goldModal; o.closeGold = () => this.setState({ goldModal: false });
+            o.goReferForm = toForm('refer'); o.goPartnerForm = toForm('partner'); o.goFriendForm = toForm('friend'); o.isFriendForm = s.goldForm === 'friend';
+            const tab = on => ({ height: 40, padding: '0 18px', borderRadius: 20, border: '1px solid ' + (on ? '#cfd3d0' : 'transparent'), background: on ? '#fff' : 'transparent', fontFamily: "'Jost',sans-serif", fontSize: 15, fontWeight: on ? 600 : 400, color: '#04523a', cursor: 'pointer' });
+            o.goldTabs = [['refer', 'Refer a business'], ['partner', 'Become a partner']].map(([k, label]) => ({ label, selected: s.goldForm === k ? 'true' : 'false', style: tab(s.goldForm === k), pick: () => this.setState({ goldForm: k, goldSent: false, gMissing: '' }) }));
+            o.isReferForm = s.goldForm === 'refer'; o.isPartnerForm = s.goldForm === 'partner';
+            o.goldOpen = !s.goldSent; o.goldSent = s.goldSent; o.gMissing = s.gMissing;
+            o.goldSubmitLabel = s.goldForm === 'friend' ? 'Send referral' : s.goldForm === 'refer' ? 'Send referral' : 'Apply to be a partner';
+            o.goldDoneTitle = s.goldForm === 'partner' ? 'Partner application received' : 'Referral received';
+            o.goldDoneText = s.goldForm === 'friend' ? 'Thanks, ' + s.fName + '. We\'ll reach out to ' + s.fFriend + '. Once their first cleaning is complete, $20.00 comes off your next one.' : s.goldForm === 'refer' ? 'Thanks, ' + s.gName + '. We\'ll reach out to ' + s.gBiz + ' and keep you posted.' : 'Thanks, ' + s.pName + '. We\'ll send your personalized referral code and link, plus the full referral terms for your review and signature.';
+            o.submitGold = () => { const req = s.goldForm === 'friend' ? [[s.fName, 'your name'], [s.fContact, 'your phone or email'], [s.fFriend, 'your friend\'s name'], [s.fFriendContact, 'your friend\'s phone or email']] : s.goldForm === 'refer' ? [[s.gBiz, 'the company name'], [s.gName, 'your name'], [s.gContact, 'your phone or email']] : [[s.pCompany, 'your company'], [s.pName, 'your full name'], [s.pEmail, 'your email']]; const miss = req.filter(r => !r[0]).map(r => r[1]); if (miss.length) return this.setState({ gMissing: 'Please add ' + miss.join(', ') + '.' }); (window.__mqForm && window.__mqForm('Gold Program', s)), this.setState({ goldSent: true, gMissing: '' }); };
+            return o;
+          })(),
+          ...(() => {
+            const o = {}; const chipJ = (k, opts) => opts.map(label => ({ label, style: this.chip(s[k] === label), onClick: () => this.setState({ [k]: label, jMissing: '' }) }));
+            ['jName', 'jPhone', 'jEmail', 'jZip', 'jRole', 'jExp', 'jNotes', 'jStart', 'jLang'].forEach(k => { o[k] = s[k]; o['set_' + k] = ev => this.setState({ [k]: ev.target.value, jMissing: '' }); });
+            const blocks = ['Morning', 'Afternoon', 'Evening', 'Overnight'];
+            o.availHead = blocks;
+            o.availRows = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map(day => ({ day, cells: blocks.map(b => { const key = day + ' ' + b, on = s.jAvail.includes(key); return { pressed: on ? 'true' : 'false', aria: key, mark: on ? '✓' : '', toggle: () => this.setState(p => ({ jAvail: on ? p.jAvail.filter(x => x !== key) : [...p.jAvail, key], jMissing: '' })), style: { height: 38, borderRadius: 8, border: '1px solid ' + (on ? '#035c41' : '#d9dcda'), background: on ? '#035c41' : '#fff', color: '#fff', fontWeight: 700, fontSize: 15, cursor: 'pointer' } }; }) }));
+            o.transChips = chipJ('jTrans', ['Own car', 'Public transit', 'Rideshare', 'Bike or scooter', 'Other']);
+            o.distChips = chipJ('jDist', ['Up to 5 miles', 'Up to 10 miles', 'Up to 20 miles', '30+ miles']);
+            o.typeChipsJ = chipJ('jType', ['Part-time', 'Full-time', 'Either']);
+            o.j18Chips = chipJ('j18', ['Yes', 'No']); o.jAuthChips = chipJ('jAuth', ['Yes', 'No']); o.jBgChips = chipJ('jBg', ['Yes', 'No']); o.jLiftChips = chipJ('jLift', ['Yes', 'No']);
+            o.setResume = ev => this.setState({ jResume: (ev.target.files && ev.target.files[0]) ? ev.target.files[0].name : '' });
+            o.jobOpen = !s.jSent; o.jobSent = s.jSent; o.jMissing = s.jMissing;
+            o.submitJob = () => { const miss = [[s.jName, 'your name'], [s.jPhone, 'your phone'], [s.jEmail, 'your email'], [s.jZip, 'your ZIP code'], [s.jTrans, 'your transportation'], [s.jDist, 'how far you will travel'], [s.jType, 'part-time or full-time'], [s.jAvail.length, 'your available times'], [s.j18, 'whether you are 18 or older'], [s.jAuth, 'your work authorization'], [s.jBg, 'the background check question'], [s.jLift, 'the physical requirements question']].filter(r => !r[0]).map(r => r[1]); if (miss.length) return this.setState({ jMissing: 'Please add ' + miss.join(', ') + '.' }); (window.__mqForm && window.__mqForm('Job application', s)), this.setState({ jSent: true, jMissing: '' }); };
+            return o;
+          })(),
+          ...(() => { const o = {}; ['cName','cPhone','cEmail','cRole','cExp','cArea','rName','rPhone','rFriend','rContact','rType'].forEach(k => { o[k] = s[k]; o['set_' + k] = ev => this.setState({ [k]: ev.target.value, cMissing: '', rMissing: '' }); }); return o; })(),
+          careerOpen: !s.cSent, careerSent: s.cSent, cMissing: s.cMissing, refOpen: !s.rSent, refSent: s.rSent, rMissing: s.rMissing,
+          apply0: () => { this.setState({ cRole: 'Cleaning Professional', cSent: false }); const el = document.getElementById('apply'); if (el) el.scrollIntoView({ block: 'start' }); },
+          apply1: () => { this.setState({ cRole: 'Cleaning Subcontractor Partner', cSent: false }); const el = document.getElementById('apply'); if (el) el.scrollIntoView({ block: 'start' }); },
+          apply2: () => { this.setState({ cRole: 'Sales and Operations', cSent: false }); const el = document.getElementById('apply'); if (el) el.scrollIntoView({ block: 'start' }); },
+          submitCareer: () => { const miss = [[s.cName, 'your name'], [s.cPhone, 'your phone'], [s.cRole, 'a role']].filter(r => !r[0]).map(r => r[1]); if (miss.length) return this.setState({ cMissing: 'Please add ' + miss.join(', ') + '.' }); (window.__mqForm && window.__mqForm('Careers interest', s)), this.setState({ cSent: true, cMissing: '' }); },
+          submitRef: () => { const miss = [[s.rName, 'your name'], [s.rPhone, 'your phone'], [s.rFriend, 'who you are referring'], [s.rContact, 'their phone or email']].filter(r => !r[0]).map(r => r[1]); if (miss.length) return this.setState({ rMissing: 'Please add ' + miss.join(', ') + '.' }); (window.__mqForm && window.__mqForm('Referral', s)), this.setState({ rSent: true, rMissing: '' }); },
+          imgGolden: com ? 'assets/golden-daka-com.png' : 'assets/golden-daka.png', imgMariz: com ? 'assets/mariz-gonzales-com.png' : 'assets/mariz-gonzales.png', imgJesna: com ? 'assets/jesna-baldeo-com.png' : 'assets/jesna-baldeo.png',
+          waLabel: s.waCopied ? 'Copied!' : '@midasfacilityservices',
+          copyWa: () => { try { navigator.clipboard.writeText('@midasfacilityservices'); } catch (e) {} this.setState({ waCopied: true }); setTimeout(() => this.setState({ waCopied: false }), 1800); }, notContact: pg !== 'contact',
+          showTrustPanel: pg !== 'team',
+          teamWrap: { display: 'flex', flexDirection: 'column' },
+          showHero: pg === 'home' || (pg === 'resbook' && !!s.bookOpen), showOffer: pg === 'home' || pg === 'offer' || pg === 'resbook', showServices: pg === 'home' || pg === 'services', showAbout: pg === 'home' || pg === 'about', showTeam: pg === 'home' || pg === 'team',
+          goHome: go('home'), goOffer: go('offer'),
+          goBook: ev => { if (ev && ev.preventDefault) ev.preventDefault(); if (pg === 'resbook') return this.setState({ bookOpen: true }); if (pg !== 'home') this.setState({ page: 'home' }); toBook(); },
+          bookWrap: pg === 'resbook' ? { position: 'fixed', inset: 0, zIndex: 1000, background: 'rgba(3,40,28,.62)', overflowY: 'auto', padding: '20px', boxSizing: 'border-box', display: 'flex', alignItems: 'flex-start', justifyContent: 'center' } : { display: 'contents' },
+          bookBackdrop: pg === 'resbook' ? () => this.setState({ bookOpen: false }) : undefined,
+          closeBook: () => this.setState({ bookOpen: false }),
+          bookRole: pg === 'resbook' ? 'dialog' : undefined, bookModal: pg === 'resbook' ? 'true' : undefined,
+          navItems: items.map(([key, label]) => ({ label, href: '#' + key, go: go(key), current: pg === key ? 'page' : 'false',
+            style: { color: pg === key ? 'var(--c-head,#037a52)' : 'var(--c-ink,#04523a)', fontWeight: pg === key ? 600 : 500, textDecoration: pg === key ? 'underline' : 'none', textDecorationColor: '#d4af37', textDecorationThickness: 2, textUnderlineOffset: 8 } })),
+        };
+      })(),
+      ...(() => {
+        const bios = {
+          golden: { name: 'Golden Daka', role: 'Founder & General Manager', img: 'assets/golden-daka.png', text: "A serial entrepreneur with more than a decade of academic and professional excellence, Mr. Daka brings a wide range of experience across business operations, strategy, and government. He graduated as valedictorian, summa cum laude, and Phi Beta Kappa from Morehouse College, then was selected as the first Zambian-born Schwarzman Scholar, the program founded by Blackstone co-founder Stephen A. Schwarzman, at Tsinghua University in Beijing, where he was also a Glencore Endowed Fellow. His career spans the world's leading consulting firm, McKinsey & Company; public service in the Office of Illinois Governor JB Pritzker and at the Carnegie Endowment for International Peace; and most recently Chief of Staff at Playlist, the roughly 2,000-person parent company of ClassPass and Mindbody. He is just as well schooled in the school of hard knocks. A first-generation immigrant from Lusaka, Zambia, he proudly credits his family for the grit and grind that define how he works. He founded Midas as one piece of a broader vision at his venture firm, TwelveVII Ventures, which is responding to the rise of artificial intelligence by building in both essential, hands-on industries and new digital solutions. At Midas, Mr. Daka leads the company's strategic direction, growth, and operational development, with a commitment to raising industry standards through technology, exceptional service, and meaningful investment in people." },
+          mariz: { name: 'Mariz Carmela Gonzales', role: 'Head of Business Operations & Strategy', img: 'assets/mariz-gonzales.png', text: 'Every championship team has an elite point guard, and Ms. Gonzales runs point for the Midas DreamTeam. She sets the plays and lays the foundation everyone needs to succeed. An assist-first player who makes everyone around her better, she is every business\'s dream. A natural-born operator with sharp business instincts and a jack of all trades who somehow masters every one, she spots the gaps in any operation and closes them before anyone else sees them. She is the reason Midas runs like a company many times its size: schedules stay full, crews show up prepared, partners stay aligned, and clients never see the moving parts. As Head of Business Operations and Strategy, she owns day-to-day operations, workforce coordination, staffing partnerships, and service delivery. Ms. Gonzales sharpened that edge over more than six years leading operations, workforce management, and project execution across the United States and the United Kingdom, for organizations including IQVIA, Aetna/CVS Health, and Acquisition Apps, where she aligned cross-functional teams, deployed workforces at scale, and rebuilt processes for efficiency. At Midas, she sets the tone for culture, expectations, and quality. As an N-1 leader reporting directly to the founder, she builds the foundation the company grows on. She holds a Bachelor of Science in Information Technology from ICCT Colleges.' },
+          jesna: { name: 'Jesna Baldeo', role: 'Head of Sales, GTM & Business Development', img: 'assets/jesna-baldeo.png', text: 'A bright star for our clients and prospective customers alike, Ms. Baldeo pairs elite client handling with speed and sharp go-to-market expertise. As Head of Sales, GTM and Business Development, she shapes how Midas reaches the market across ads, inbound, and outbound, and turns conversations into lasting client relationships. Fluent in modern sales tools, from CRM automation to prospecting and calling platforms, she moves fast without ever losing the personal touch. For most of our clients, Ms. Baldeo is their first conversation with Midas, and the team trusts her to nurture each one personally, match them with the offer that fits them best, and bring what she hears from customers back to the rest of the company. With an unteachable knack for deal-making, she brings the flavor to our organization and relentlessly finds new ways to make Midas the top facility maintenance firm in America. Ms. Baldeo brings more than seven years of experience across sales, client relationship management, real estate acquisitions, and financial operations, with roles at Tata Consultancy Services, Cognizant, and Catalyst Finance Partners. A consistent top performer with a track record of meeting and exceeding targets, she is skilled in consultative selling, contract negotiation, business development, and customer retention. Ms. Baldeo earned a Bachelor of Secondary Education in English from Osmeña Colleges.' },
+        };
+        const b = bios[s.bio] || bios.golden;
+        return {
+          bioOpen: !!s.bio, bioName: b.name, bioRole: b.role, bioImg: com ? b.img.replace('.png', '-com.png') : b.img, bioAlt: 'Portrait of ' + b.name, bioText: b.text,
+          openGolden: () => this.setState({ bio: 'golden' }), openMariz: () => this.setState({ bio: 'mariz' }), openJesna: () => this.setState({ bio: 'jesna' }),
+          closeBio: () => this.setState({ bio: '' }), stopClick: ev => ev.stopPropagation(),
+          ...(() => {
+            const people = {
+              golden: { name: 'Golden Daka', role: 'Founder & General Manager', img: 'assets/golden-daka.png', phone: '', email: 'gd@midasfacilityservices.com' },
+              mariz: { name: 'Mariz Carmela Gonzales', role: 'Head of Business Operations & Strategy', img: 'assets/mariz-gonzales.png', phone: '571-517-2359', email: 'mariz@midasfacilityservices.com' },
+              jesna: { name: 'Jesna Baldeo', role: 'Head of Sales, GTM & Business Development', img: 'assets/jesna-baldeo.png', phone: '571-771-2261', email: 'jesna@midasfacilityservices.com' },
+            };
+            const c = people[s.contact] || people.golden;
+            return {
+              contactOpen: !!s.contact, contactName: c.name, contactRole: c.role, contactImg: com ? c.img.replace('.png', '-com.png') : c.img,
+              contactPhone: c.phone, contactTel: 'tel:+1' + c.phone.replace(/[^0-9]/g, ''), contactEmail: c.email, contactMailto: 'mailto:' + c.email,
+              openContactGolden: () => this.setState({ contact: 'golden' }), openContactMariz: () => this.setState({ contact: 'mariz' }), openContactJesna: () => this.setState({ contact: 'jesna' }),
+              closeContact: () => this.setState({ contact: '' }),
+            };
+          })(),
+        };
+      })(),
+    };
+  }
+}
+</script>
+</body>
+</html>
